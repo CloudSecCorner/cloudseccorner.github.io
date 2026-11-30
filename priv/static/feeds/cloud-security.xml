@@ -7,8 +7,18 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 07:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:50:24 GMT</lastBuildDate>
     <item>
+  <title>Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</title>
+  <link>https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</guid>
+  <pubDate>Sun, 29 Nov 2026 08:30:58 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
   <title>Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context</title>
   <link>https://www.wiz.io/blog/introducing-wiz-adr</link>
   <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-adr</guid>
