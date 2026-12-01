@@ -7,8 +7,118 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 08:50:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:25:26 GMT</lastBuildDate>
     <item>
+  <title>How to turn legacy remediation playbooks into AI agents and share them with everyone</title>
+  <link>https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</guid>
+  <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>easyDNS Data Breach Impacts Customer Information</title>
+  <link>https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</guid>
+  <pubDate>Tue, 01 Dec 2026 13:37:38 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Wiz Green Agent is now generally available: Remediate risks at AI speed</title>
+  <link>https://www.wiz.io/blog/wiz-green-agent-generally-available</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-green-agent-generally-available</guid>
+  <pubDate>Tue, 01 Dec 2026 13:00:05 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Age of Entitlement: Attacking Entra&#39;s access packages</title>
+  <link>https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/</link>
+  <guid isPermaLink="true">https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/</guid>
+  <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
+  <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
+</item>
+
+<item>
+  <title>Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview</title>
+  <link>https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</guid>
+  <pubDate>Mon, 30 Nov 2026 17:08:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Closing the Cloud Security Loop: From Detection to Prevention</title>
+  <link>https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention</guid>
+  <pubDate>Mon, 30 Nov 2026 16:07:24 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</title>
+  <link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</guid>
+  <pubDate>Mon, 30 Nov 2026 16:02:56 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>What Do ARTEX Attacks Reveal About the Need for Runtime Security?</title>
+  <link>https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/</link>
+  <guid isPermaLink="true">https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/</guid>
+  <pubDate>Mon, 30 Nov 2026 16:00:41 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
+  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
+</item>
+
+<item>
+  <title>Cloud CISO Perspectives: Security Summit 2026: A CISO&#39;s guide to machine-speed defense</title>
+  <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/</guid>
+  <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands</title>
+  <link>https://www.wiz.io/blog/wiz-at-reinvent-2026</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-at-reinvent-2026</guid>
+  <pubDate>Mon, 30 Nov 2026 13:01:02 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
+  <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
+  <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
+  <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from CrowdStrike. Read the original article at the publisher.</description>
+  <source url="https://www.crowdstrike.com/en-us/blog/feed">CrowdStrike</source>
+</item>
+
+<item>
   <title>Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</title>
   <link>https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</link>
   <guid isPermaLink="true">https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</guid>
@@ -236,6 +346,16 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
   <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>How to Mitigate the Risk from AI-Generated Apps Built by Your &#39;Citizen Coder&#39; Employees</title>
+  <link>https://cloudsecurityalliance.org/articles/how-to-mitigate-the-risk-from-ai-generated-apps-built-by-your-citizen-coder-employees</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/how-to-mitigate-the-risk-from-ai-generated-apps-built-by-your-citizen-coder-employees</guid>
+  <pubDate>Mon, 23 Nov 2026 21:26:19 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -719,6 +839,16 @@
 </item>
 
 <item>
+  <title>When AI Finds Vulnerabilities Faster Than We Can Trust Them</title>
+  <link>https://cloudsecurityalliance.org/articles/when-ai-finds-vulnerabilities-faster-than-we-can-trust-them</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/when-ai-finds-vulnerabilities-faster-than-we-can-trust-them</guid>
+  <pubDate>Tue, 17 Nov 2026 20:08:09 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>How Operationalizing AI Governance Helps Securely Scale Enterprise AI Adoption</title>
   <link>https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption</guid>
@@ -1059,26 +1189,6 @@
 </item>
 
 <item>
-  <title>AI Doesn’t Just Need Guardrails. It Actually Needs Independent Assurance.</title>
-  <link>https://cloudsecurityalliance.org/articles/ai-doesn-t-just-need-guardrails-it-actually-needs-independent-assurance</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-doesn-t-just-need-guardrails-it-actually-needs-independent-assurance</guid>
-  <pubDate>Tue, 10 Nov 2026 19:56:26 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>How to Contain Shadow AI, As It Takes on Multiple Forms and Spreads Throughout Your Environment</title>
-  <link>https://cloudsecurityalliance.org/articles/how-to-contain-shadow-ai-as-it-takes-on-multiple-forms-and-spreads-throughout-your-environment</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/how-to-contain-shadow-ai-as-it-takes-on-multiple-forms-and-spreads-throughout-your-environment</guid>
-  <pubDate>Tue, 10 Nov 2026 19:56:18 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)</title>
   <link>https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</guid>
@@ -1166,16 +1276,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
   <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
-  <title>Trusted by Default: Qubole Cross-Account Access Abused in the Wild</title>
-  <link>https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild</guid>
-  <pubDate>Mon, 09 Nov 2026 14:56:32 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1309,16 +1409,6 @@
 </item>
 
 <item>
-  <title>The ROI of Agentic Remediation: Real-World Results with Wiz Green Agent</title>
-  <link>https://www.wiz.io/blog/green-agent-agentic-remediation</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/green-agent-agentic-remediation</guid>
-  <pubDate>Tue, 03 Nov 2026 13:00:00 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>CrowdStrike Advances AI Security and Safety from Endpoint to Cloud</title>
   <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-ai-security-and-safety-falcon-guardian/</link>
   <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-ai-security-and-safety-falcon-guardian/</guid>
@@ -1326,36 +1416,6 @@
   <category>Cloud Security</category>
   <description>Cloud security research from CrowdStrike. Read the original article at the publisher.</description>
   <source url="https://www.crowdstrike.com/en-us/blog/feed">CrowdStrike</source>
-</item>
-
-<item>
-  <title>DarkBlinders Compromises Israeli Target and Iraqi Kurdish Government Cloud Environment</title>
-  <link>https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html</guid>
-  <pubDate>Mon, 02 Nov 2026 14:46:05 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>From Reactive to Proactive: Empowering SOC Teams with the Wiz Red and Blue Agents</title>
-  <link>https://www.wiz.io/blog/soc-alerts-red-and-blue-agents</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/soc-alerts-red-and-blue-agents</guid>
-  <pubDate>Mon, 02 Nov 2026 13:13:46 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
-  <title>“Black October” for AI Developer Platforms</title>
-  <link>https://www.wiz.io/blog/black-october-for-ai-developer-platforms</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/black-october-for-ai-developer-platforms</guid>
-  <pubDate>Fri, 30 Oct 2026 22:51:44 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1666,16 +1726,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Sonrai Security. Read the original article at the publisher.</description>
   <source url="https://sonraisecurity.com/feed/">Sonrai Security</source>
-</item>
-
-<item>
-  <title>Cloud CISO Perspectives: New Gemini Notebook can help CISOs and policymakers prepare for PQC</title>
-  <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-new-gemini-notebook-can-help-cisos-policymakers-prepare-for-pqc/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-new-gemini-notebook-can-help-cisos-policymakers-prepare-for-pqc/</guid>
-  <pubDate>Wed, 14 Oct 2026 16:00:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
 </item>
 
 <item>
