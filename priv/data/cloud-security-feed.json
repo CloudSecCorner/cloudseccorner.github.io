@@ -1,6 +1,78 @@
 {
-  "attempted_at": "2026-12-01T16:25:26Z",
+  "attempted_at": "2026-12-02T21:52:14Z",
   "items": [
+    {
+      "id": "7cfe8f7a0aee5f3aaf68",
+      "published_at": "2026-12-02T17:00:00Z",
+      "source_id": "google",
+      "source_name": "Google Cloud Security",
+      "title": "How Confidential Agents can help you achieve continuous compliance",
+      "topic": "Identity & Access",
+      "url": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/"
+    },
+    {
+      "id": "b067b82c3229ea529aaf",
+      "published_at": "2026-12-02T14:00:00Z",
+      "source_id": "tenable",
+      "source_name": "Tenable Research",
+      "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+      "topic": "Identity & Access",
+      "url": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies"
+    },
+    {
+      "id": "3b737076aa85219aa26e",
+      "published_at": "2026-12-02T14:00:00Z",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Security",
+      "title": "Varlock is joining Cloudflare",
+      "topic": "Data Protection",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/"
+    },
+    {
+      "id": "76cdc1fd8a0e6ce8f633",
+      "published_at": "2026-12-02T13:00:00Z",
+      "source_id": "wiz",
+      "source_name": "Wiz Cloud Security",
+      "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
+      "topic": "Cloud Security",
+      "url": "https://www.wiz.io/blog/introducing-wiz-for-saas-security"
+    },
+    {
+      "id": "957fb0a5273cc0d82def",
+      "published_at": "2026-12-01T21:53:46Z",
+      "source_id": "tenable",
+      "source_name": "Tenable Research",
+      "title": "Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
+      "topic": "Identity & Access",
+      "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security"
+    },
+    {
+      "id": "00503d3d3edc8e5d92d8",
+      "published_at": "2026-12-01T21:36:53Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "Standing Orders",
+      "topic": "Cloud Security",
+      "url": "https://cloudsecurityalliance.org/articles/standing-orders"
+    },
+    {
+      "id": "b4d7fb75a01724ef7463",
+      "published_at": "2026-12-01T18:33:39Z",
+      "source_id": "aws",
+      "source_name": "AWS Security Blog",
+      "title": "Announcing the general availability of AWS Assurance",
+      "topic": "Threat Detection & Response",
+      "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/"
+    },
+    {
+      "id": "4f2234cf3d966de062e3",
+      "published_at": "2026-12-01T17:00:00Z",
+      "source_id": "google",
+      "source_name": "Google Cloud Security",
+      "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+      "topic": "Threat Detection & Response",
+      "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/"
+    },
     {
       "id": "1b96f7256dc84353abf0",
       "published_at": "2026-12-01T14:00:00Z",
@@ -27,6 +99,15 @@
       "title": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
       "topic": "Threat Detection & Response",
       "url": "https://www.wiz.io/blog/wiz-green-agent-generally-available"
+    },
+    {
+      "id": "1eab420beb1511f51efd",
+      "published_at": "2026-12-01T06:00:00Z",
+      "source_id": "crowdstrike",
+      "source_name": "CrowdStrike",
+      "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+      "topic": "Cloud Security",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/"
     },
     {
       "id": "ee09b86361b4c889e4ee",
@@ -551,15 +632,6 @@
       "url": "https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/"
     },
     {
-      "id": "e65cfa74774375b98b04",
-      "published_at": "2026-11-19T19:20:58Z",
-      "source_id": "aws",
-      "source_name": "AWS Security Blog",
-      "title": "How AWS Security Incident Response triages your security findings",
-      "topic": "Threat Detection & Response",
-      "url": "https://aws.amazon.com/blogs/security/how-aws-security-incident-response-triages-your-security-findings/"
-    },
-    {
       "id": "8dd69641e567678eeae3",
       "published_at": "2026-11-19T16:15:00Z",
       "source_id": "tenable",
@@ -695,6 +767,15 @@
       "url": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html"
     },
     {
+      "id": "4ac8e0544166a0c86a86",
+      "published_at": "2026-11-18T03:38:40Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "Is Your Digital Identity Ready for the Quantum Era?",
+      "topic": "Identity & Access",
+      "url": "https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era"
+    },
+    {
       "id": "2dc7697bd472bbc8fe2d",
       "published_at": "2026-11-18T03:30:40Z",
       "source_id": "csa",
@@ -738,6 +819,24 @@
       "title": "Microsoft agent-framework Compromised: Credential Stealer Targets Azure and CI Pipelines",
       "topic": "Identity & Access",
       "url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi"
+    },
+    {
+      "id": "1be33a89565330f1dc19",
+      "published_at": "2026-11-17T20:09:07Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "AI Agents Have Never Had More Access. Most Teams Still Can't Tell You What Their Agents Will Do With It.",
+      "topic": "Threat Detection & Response",
+      "url": "https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it"
+    },
+    {
+      "id": "9179092b44e6552516fa",
+      "published_at": "2026-11-17T20:08:43Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "The Problem of Re-defining Human Value in the Agentic Age",
+      "topic": "Cloud Security",
+      "url": "https://cloudsecurityalliance.org/articles/the-problem-of-re-defining-human-value-in-the-agentic-age"
     },
     {
       "id": "c82495d00ac75bc77c68",
@@ -1028,42 +1127,6 @@
       "url": "https://cloudsecurityalliance.org/articles/lost-in-delegation"
     },
     {
-      "id": "b0f36ab5f265b5d75fd4",
-      "published_at": "2026-11-10T19:58:18Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "Minimum Viable AI Security: 9 Steps to Build Your Program in 90 Days",
-      "topic": "Cloud Security",
-      "url": "https://cloudsecurityalliance.org/articles/minimum-viable-ai-security-9-steps-to-build-your-program-in-90-days"
-    },
-    {
-      "id": "5c1fe733af7aacd34763",
-      "published_at": "2026-11-10T19:57:41Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "Human-in-the-Loop: When Should a Human Approve an AI Action?",
-      "topic": "Cloud Security",
-      "url": "https://cloudsecurityalliance.org/articles/human-in-the-loop-when-should-a-human-approve-an-ai-action"
-    },
-    {
-      "id": "c309da32751ec951aaa3",
-      "published_at": "2026-11-10T19:57:39Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "DLP and UEBA Are Asking the Wrong Insider Risk Questions",
-      "topic": "Cloud Security",
-      "url": "https://cloudsecurityalliance.org/articles/dlp-and-ueba-are-asking-the-wrong-insider-risk-questions"
-    },
-    {
-      "id": "cfedc16cddb8ed7c74a3",
-      "published_at": "2026-11-10T19:56:45Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "The Cloud Configuration Blind Spot: Lessons from GitHub’s Outage",
-      "topic": "Threat Detection & Response",
-      "url": "https://cloudsecurityalliance.org/articles/the-cloud-configuration-blind-spot-lessons-from-github-s-outage"
-    },
-    {
       "id": "7d3f817fd972763e77cd",
       "published_at": "2026-11-10T19:01:34Z",
       "source_id": "tenable",
@@ -1098,15 +1161,6 @@
       "title": "Why Does AI Agent Security in Banking Require More Than Alerts?",
       "topic": "Identity & Access",
       "url": "https://www.aquasec.com/blog/ai-agent-security-banking-runtime/"
-    },
-    {
-      "id": "1da084ef80b734cc6fec",
-      "published_at": "2026-11-10T13:48:36Z",
-      "source_id": "wiz",
-      "source_name": "Wiz Cloud Security",
-      "title": "Wiz and ISMAP: Building the Foundation for Japan's Public Sector",
-      "topic": "Cloud Security",
-      "url": "https://www.wiz.io/blog/wiz-and-ismap-for-japan-public-sector"
     },
     {
       "id": "40742b5d929625196074",
@@ -1514,24 +1568,6 @@
       "url": "https://www.tenable.com/blog/secure-ai-agent-identities-microsoft-entra-agent-id-tenable-one"
     },
     {
-      "id": "93f6d58fd8eab39b8f5b",
-      "published_at": "2026-10-16T16:00:00Z",
-      "source_id": "google",
-      "source_name": "Google Cloud Security",
-      "title": "Announcing Wiz Runtime Sensor add-on for GKE: Turnkey threat detection for Kubernetes",
-      "topic": "Kubernetes & Containers",
-      "url": "https://cloud.google.com/blog/products/identity-security/wiz-sensor-for-gke-turnkey-threat-detection-for-kubernetes/"
-    },
-    {
-      "id": "81c01600070c74d07c85",
-      "published_at": "2026-10-15T16:00:00Z",
-      "source_id": "google",
-      "source_name": "Google Cloud Security",
-      "title": "Modernizing perimeter security: Scalable perimeters with VPC Service Controls",
-      "topic": "Identity & Access",
-      "url": "https://cloud.google.com/blog/products/identity-security/introducing-new-scalable-perimeter-options-with-vpc-service-controls/"
-    },
-    {
       "id": "e60ad06b0b3eddcdf292",
       "published_at": "2026-10-15T13:59:49Z",
       "source_id": "aqua",
@@ -1736,7 +1772,7 @@
       "error": null,
       "feed_url": "https://aws.amazon.com/blogs/security/feed/",
       "id": "aws",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "AWS Security Blog",
       "site_url": "https://aws.amazon.com/blogs/security/",
       "status": "ok"
@@ -1745,7 +1781,7 @@
       "error": null,
       "feed_url": "https://cloudblog.withgoogle.com/products/identity-security/rss/",
       "id": "google",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Google Cloud Security",
       "site_url": "https://cloud.google.com/blog/products/identity-security/",
       "status": "ok"
@@ -1754,7 +1790,7 @@
       "error": null,
       "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "id": "microsoft",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Microsoft Security",
       "site_url": "https://www.microsoft.com/en-us/security/blog/",
       "status": "ok"
@@ -1763,7 +1799,7 @@
       "error": null,
       "feed_url": "https://www.wiz.io/feed/rss.xml",
       "id": "wiz",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Wiz Cloud Security",
       "site_url": "https://www.wiz.io/blog",
       "status": "ok"
@@ -1772,7 +1808,7 @@
       "error": null,
       "feed_url": "https://securitylabs.datadoghq.com/rss/feed.xml",
       "id": "datadog",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Datadog Security Labs",
       "site_url": "https://securitylabs.datadoghq.com/",
       "status": "ok"
@@ -1781,7 +1817,7 @@
       "error": null,
       "feed_url": "https://www.aquasec.com/feed/",
       "id": "aqua",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Aqua Security",
       "site_url": "https://www.aquasec.com/blog/",
       "status": "ok"
@@ -1790,7 +1826,7 @@
       "error": null,
       "feed_url": "https://www.sysdig.com/blog/rss.xml",
       "id": "sysdig",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Sysdig Threat Research",
       "site_url": "https://www.sysdig.com/blog",
       "status": "ok"
@@ -1799,7 +1835,7 @@
       "error": null,
       "feed_url": "https://unit42.paloaltonetworks.com/feed/",
       "id": "unit42",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Palo Alto Networks Unit 42",
       "site_url": "https://unit42.paloaltonetworks.com/",
       "status": "ok"
@@ -1808,7 +1844,7 @@
       "error": null,
       "feed_url": "https://blog.cloudflare.com/rss/",
       "id": "cloudflare",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Cloudflare Security",
       "site_url": "https://blog.cloudflare.com/",
       "status": "ok"
@@ -1817,7 +1853,7 @@
       "error": null,
       "feed_url": "https://www.sentinelone.com/labs/feed/",
       "id": "sentinellabs",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "SentinelLabs",
       "site_url": "https://www.sentinelone.com/labs/",
       "status": "ok"
@@ -1826,7 +1862,7 @@
       "error": null,
       "feed_url": "https://snyk.io/blog/feed/",
       "id": "snyk",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Snyk Security Research",
       "site_url": "https://snyk.io/blog/",
       "status": "ok"
@@ -1835,7 +1871,7 @@
       "error": null,
       "feed_url": "https://sonraisecurity.com/feed/",
       "id": "sonrai",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Sonrai Security",
       "site_url": "https://sonraisecurity.com/blog/",
       "status": "ok"
@@ -1844,7 +1880,7 @@
       "error": null,
       "feed_url": "https://www.tenable.com/blog/feed",
       "id": "tenable",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Tenable Research",
       "site_url": "https://www.tenable.com/blog",
       "status": "ok"
@@ -1853,7 +1889,7 @@
       "error": null,
       "feed_url": "https://www.crowdstrike.com/en-us/blog/feed",
       "id": "crowdstrike",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "CrowdStrike",
       "site_url": "https://www.crowdstrike.com/en-us/blog/",
       "status": "ok"
@@ -1862,7 +1898,7 @@
       "error": null,
       "feed_url": "https://blog.trailofbits.com/index.xml",
       "id": "trailofbits",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Trail of Bits",
       "site_url": "https://blog.trailofbits.com/",
       "status": "ok"
@@ -1871,7 +1907,7 @@
       "error": null,
       "feed_url": "https://cloudsecurityalliance.org/feed/",
       "id": "csa",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "Cloud Security Alliance",
       "site_url": "https://cloudsecurityalliance.org/blog",
       "status": "ok"
@@ -1880,7 +1916,7 @@
       "error": null,
       "feed_url": "https://www.securityweek.com/feed/",
       "id": "securityweek",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "SecurityWeek",
       "site_url": "https://www.securityweek.com/",
       "status": "ok"
@@ -1889,12 +1925,12 @@
       "error": null,
       "feed_url": "https://feeds.feedburner.com/TheHackersNews",
       "id": "hackernews",
-      "last_success_at": "2026-12-01T16:25:26Z",
+      "last_success_at": "2026-12-02T21:52:14Z",
       "name": "The Hacker News",
       "site_url": "https://thehackernews.com/",
       "status": "ok"
     }
   ],
-  "updated_at": "2026-12-01T16:25:26Z",
+  "updated_at": "2026-12-02T21:52:14Z",
   "version": 1
 }

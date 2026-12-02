@@ -7,8 +7,88 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 16:25:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:52:14 GMT</lastBuildDate>
     <item>
+  <title>How Confidential Agents can help you achieve continuous compliance</title>
+  <link>https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</guid>
+  <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Start with exposure: a BOD 26-04 compliance playbook for federal agencies</title>
+  <link>https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies</guid>
+  <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Varlock is joining Cloudflare</title>
+  <link>https://blog.cloudflare.com/varlock-joins-cloudflare/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/varlock-joins-cloudflare/</guid>
+  <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Data Protection</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph</title>
+  <link>https://www.wiz.io/blog/introducing-wiz-for-saas-security</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-for-saas-security</guid>
+  <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Anthropic&#39;s lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security</title>
+  <link>https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security</guid>
+  <pubDate>Tue, 01 Dec 2026 21:53:46 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Standing Orders</title>
+  <link>https://cloudsecurityalliance.org/articles/standing-orders</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/standing-orders</guid>
+  <pubDate>Tue, 01 Dec 2026 21:36:53 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
+  <title>Announcing the general availability of AWS Assurance</title>
+  <link>https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/</guid>
+  <pubDate>Tue, 01 Dec 2026 18:33:39 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Customers cite 319% ROI with Gemini in Google Security Operations</title>
+  <link>https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/</guid>
+  <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
   <title>How to turn legacy remediation playbooks into AI agents and share them with everyone</title>
   <link>https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</guid>
@@ -36,6 +116,16 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
   <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
+  <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
+  <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
+  <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from CrowdStrike. Read the original article at the publisher.</description>
+  <source url="https://www.crowdstrike.com/en-us/blog/feed">CrowdStrike</source>
 </item>
 
 <item>
@@ -619,16 +709,6 @@
 </item>
 
 <item>
-  <title>How AWS Security Incident Response triages your security findings</title>
-  <link>https://aws.amazon.com/blogs/security/how-aws-security-incident-response-triages-your-security-findings/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/how-aws-security-incident-response-triages-your-security-findings/</guid>
-  <pubDate>Thu, 19 Nov 2026 19:20:58 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>Identity context is essential for exposure management: Tenable One adds ways to bring in identity security data</title>
   <link>https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</guid>
@@ -779,6 +859,16 @@
 </item>
 
 <item>
+  <title>Is Your Digital Identity Ready for the Quantum Era?</title>
+  <link>https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</guid>
+  <pubDate>Wed, 18 Nov 2026 03:38:40 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>ARTEX and Autonomous Offensive Frameworks</title>
   <link>https://cloudsecurityalliance.org/articles/artex-and-autonomous-offensive-frameworks</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/artex-and-autonomous-offensive-frameworks</guid>
@@ -826,6 +916,26 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
   <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>AI Agents Have Never Had More Access. Most Teams Still Can&#39;t Tell You What Their Agents Will Do With It.</title>
+  <link>https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</guid>
+  <pubDate>Tue, 17 Nov 2026 20:09:07 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
+  <title>The Problem of Re-defining Human Value in the Agentic Age</title>
+  <link>https://cloudsecurityalliance.org/articles/the-problem-of-re-defining-human-value-in-the-agentic-age</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-problem-of-re-defining-human-value-in-the-agentic-age</guid>
+  <pubDate>Tue, 17 Nov 2026 20:08:43 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1149,46 +1259,6 @@
 </item>
 
 <item>
-  <title>Minimum Viable AI Security: 9 Steps to Build Your Program in 90 Days</title>
-  <link>https://cloudsecurityalliance.org/articles/minimum-viable-ai-security-9-steps-to-build-your-program-in-90-days</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/minimum-viable-ai-security-9-steps-to-build-your-program-in-90-days</guid>
-  <pubDate>Tue, 10 Nov 2026 19:58:18 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>Human-in-the-Loop: When Should a Human Approve an AI Action?</title>
-  <link>https://cloudsecurityalliance.org/articles/human-in-the-loop-when-should-a-human-approve-an-ai-action</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/human-in-the-loop-when-should-a-human-approve-an-ai-action</guid>
-  <pubDate>Tue, 10 Nov 2026 19:57:41 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>DLP and UEBA Are Asking the Wrong Insider Risk Questions</title>
-  <link>https://cloudsecurityalliance.org/articles/dlp-and-ueba-are-asking-the-wrong-insider-risk-questions</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/dlp-and-ueba-are-asking-the-wrong-insider-risk-questions</guid>
-  <pubDate>Tue, 10 Nov 2026 19:57:39 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>The Cloud Configuration Blind Spot: Lessons from GitHub’s Outage</title>
-  <link>https://cloudsecurityalliance.org/articles/the-cloud-configuration-blind-spot-lessons-from-github-s-outage</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-cloud-configuration-blind-spot-lessons-from-github-s-outage</guid>
-  <pubDate>Tue, 10 Nov 2026 19:56:45 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)</title>
   <link>https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</guid>
@@ -1226,16 +1296,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>Wiz and ISMAP: Building the Foundation for Japan&#39;s Public Sector</title>
-  <link>https://www.wiz.io/blog/wiz-and-ismap-for-japan-public-sector</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-and-ismap-for-japan-public-sector</guid>
-  <pubDate>Tue, 10 Nov 2026 13:48:36 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1686,26 +1746,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
   <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
-  <title>Announcing Wiz Runtime Sensor add-on for GKE: Turnkey threat detection for Kubernetes</title>
-  <link>https://cloud.google.com/blog/products/identity-security/wiz-sensor-for-gke-turnkey-threat-detection-for-kubernetes/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/wiz-sensor-for-gke-turnkey-threat-detection-for-kubernetes/</guid>
-  <pubDate>Fri, 16 Oct 2026 16:00:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
-  <title>Modernizing perimeter security: Scalable perimeters with VPC Service Controls</title>
-  <link>https://cloud.google.com/blog/products/identity-security/introducing-new-scalable-perimeter-options-with-vpc-service-controls/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/introducing-new-scalable-perimeter-options-with-vpc-service-controls/</guid>
-  <pubDate>Thu, 15 Oct 2026 16:00:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
 </item>
 
 <item>
