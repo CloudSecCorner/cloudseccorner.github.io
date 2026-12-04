@@ -7,8 +7,88 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 21:52:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:19:56 GMT</lastBuildDate>
     <item>
+  <title>Assess your post-quantum readiness with Tenable One</title>
+  <link>https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one</guid>
+  <pubDate>Thu, 03 Dec 2026 23:27:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration</title>
+  <link>https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility</guid>
+  <pubDate>Thu, 03 Dec 2026 20:09:17 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Wiz AIDR: Evolving Detection and Response for the Agentic Era</title>
+  <link>https://www.wiz.io/blog/wiz-aidr</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-aidr</guid>
+  <pubDate>Thu, 03 Dec 2026 15:27:31 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Project Quantum Leap: Cloudflare will be fully post-quantum in 2027</title>
+  <link>https://blog.cloudflare.com/project-quantum-leap/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/project-quantum-leap/</guid>
+  <pubDate>Thu, 03 Dec 2026 12:13:29 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies</title>
+  <link>https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html</guid>
+  <pubDate>Thu, 03 Dec 2026 08:56:46 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Beyond the Container: Securing Kubernetes from Audit Logs to Runtime</title>
+  <link>https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</link>
+  <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</guid>
+  <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from CrowdStrike. Read the original article at the publisher.</description>
+  <source url="https://www.crowdstrike.com/en-us/blog/feed">CrowdStrike</source>
+</item>
+
+<item>
+  <title>Accelerating the adoption of post-quantum cryptography</title>
+  <link>https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/</guid>
+  <pubDate>Thu, 03 Dec 2026 03:45:45 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Kubernetes 1.38 - New security features</title>
+  <link>https://www.sysdig.com/blog/kubernetes-1-38-new-security-features</link>
+  <guid isPermaLink="true">https://www.sysdig.com/blog/kubernetes-1-38-new-security-features</guid>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
+  <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
+</item>
+
+<item>
   <title>How Confidential Agents can help you achieve continuous compliance</title>
   <link>https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</link>
   <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</guid>
@@ -699,16 +779,6 @@
 </item>
 
 <item>
-  <title>Introducing the new AWS WAF security analytics dashboard</title>
-  <link>https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/</guid>
-  <pubDate>Thu, 19 Nov 2026 21:10:43 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>Identity context is essential for exposure management: Tenable One adds ways to bring in identity security data</title>
   <link>https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</guid>
@@ -919,11 +989,31 @@
 </item>
 
 <item>
+  <title>Testing AI Systems: Why Static Prompt Lists Miss What Really Matters</title>
+  <link>https://cloudsecurityalliance.org/articles/testing-ai-systems-why-static-prompt-lists-miss-what-really-matters</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/testing-ai-systems-why-static-prompt-lists-miss-what-really-matters</guid>
+  <pubDate>Tue, 17 Nov 2026 20:09:27 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>AI Agents Have Never Had More Access. Most Teams Still Can&#39;t Tell You What Their Agents Will Do With It.</title>
   <link>https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</guid>
   <pubDate>Tue, 17 Nov 2026 20:09:07 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
+  <title>16,000+ Exposed Supabase Databases: The Security Risk of Cloud Misconfiguration</title>
+  <link>https://cloudsecurityalliance.org/articles/16-000-exposed-supabase-databases-the-security-risk-of-cloud-misconfiguration</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/16-000-exposed-supabase-databases-the-security-risk-of-cloud-misconfiguration</guid>
+  <pubDate>Tue, 17 Nov 2026 20:09:03 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
   <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
@@ -1199,16 +1289,6 @@
 </item>
 
 <item>
-  <title>Critical RCE Vulnerability in Apache HTTP Server: Everything You Need To Know</title>
-  <link>https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability</guid>
-  <pubDate>Wed, 11 Nov 2026 19:49:10 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets</title>
   <link>https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</guid>
@@ -1239,26 +1319,6 @@
 </item>
 
 <item>
-  <title>How Penetration Testing Strengthens Your Cyber Insurance Renewal Strategy</title>
-  <link>https://cloudsecurityalliance.org/articles/how-penetration-testing-strengthens-your-cyber-insurance-renewal-strategy</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/how-penetration-testing-strengthens-your-cyber-insurance-renewal-strategy</guid>
-  <pubDate>Tue, 10 Nov 2026 19:58:59 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>Lost in Delegation</title>
-  <link>https://cloudsecurityalliance.org/articles/lost-in-delegation</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/lost-in-delegation</guid>
-  <pubDate>Tue, 10 Nov 2026 19:58:30 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)</title>
   <link>https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</guid>
@@ -1276,16 +1336,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
   <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
-  <title>How to Evaluate AI Agent Cybersecurity Capabilities</title>
-  <link>https://www.wiz.io/blog/cyber-model-arena-ai-benchmark</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/cyber-model-arena-ai-benchmark</guid>
-  <pubDate>Tue, 10 Nov 2026 16:03:25 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1446,16 +1496,6 @@
   <category>Cloud Security</category>
   <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
   <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
-</item>
-
-<item>
-  <title>Google Warns LLMjacking Attacks Are Costing Some Enterprises Up to $1 Million in Cloud Charges</title>
-  <link>https://thehackernews.com/2026/11/google-warns-llmjacking-attacks-are.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/google-warns-llmjacking-attacks-are.html</guid>
-  <pubDate>Tue, 03 Nov 2026 15:41:53 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1954,16 +1994,6 @@
   <guid isPermaLink="true">https://www.sysdig.com/blog/how-runtime-insights-help-with-container-security</guid>
   <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
   <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
-  <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
-</item>
-
-<item>
-  <title>Cloud security and the power of runtime insights</title>
-  <link>https://www.sysdig.com/blog/cloud-security-and-the-power-of-runtime-insights</link>
-  <guid isPermaLink="true">https://www.sysdig.com/blog/cloud-security-and-the-power-of-runtime-insights</guid>
-  <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-  <category>Cloud Security</category>
   <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
   <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
 </item>
