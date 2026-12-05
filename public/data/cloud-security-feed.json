@@ -1,6 +1,87 @@
 {
-  "attempted_at": "2026-12-04T01:19:56Z",
+  "attempted_at": "2026-12-05T08:12:47Z",
   "items": [
+    {
+      "id": "161b9f91c0fec8d8ee85",
+      "published_at": "2026-12-05T05:51:09Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "topic": "Identity & Access",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
+      "id": "63cbb4bd1c6474f3f961",
+      "published_at": "2026-12-04T21:57:05Z",
+      "source_id": "aws",
+      "source_name": "AWS Security Blog",
+      "title": "Introducing AWS Credential Daemon",
+      "topic": "Identity & Access",
+      "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/"
+    },
+    {
+      "id": "caad66df69b4e5d64cae",
+      "published_at": "2026-12-04T21:05:18Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "Cybersecurity Community Calls for Faster Transition to Post-Quantum Cryptography",
+      "topic": "Cloud Security",
+      "url": "https://cloudsecurityalliance.org/articles/cybersecurity-community-calls-for-faster-transition-to-post-quantum-cryptography"
+    },
+    {
+      "id": "94f881dd56c3b394d869",
+      "published_at": "2026-12-04T18:03:27Z",
+      "source_id": "aws",
+      "source_name": "AWS Security Blog",
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "topic": "Identity & Access",
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/"
+    },
+    {
+      "id": "8571eda5df3bda6626fe",
+      "published_at": "2026-12-04T14:34:28Z",
+      "source_id": "aqua",
+      "source_name": "Aqua Security",
+      "title": "How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?",
+      "topic": "Cloud Security",
+      "url": "https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/"
+    },
+    {
+      "id": "fda4e73ed3e9565c72e5",
+      "published_at": "2026-12-04T13:00:01Z",
+      "source_id": "wiz",
+      "source_name": "Wiz Cloud Security",
+      "title": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
+      "topic": "Identity & Access",
+      "url": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available"
+    },
+    {
+      "id": "5b341a7601546984b0bf",
+      "published_at": "2026-12-04T11:36:14Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "topic": "Threat Detection & Response",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "id": "cfd7362adb56f556134f",
+      "published_at": "2026-12-04T04:00:00Z",
+      "source_id": "snyk",
+      "source_name": "Snyk Security Research",
+      "title": "NSA Advises Inventorying Your Cryptography First: Here's How to Start Today",
+      "topic": "Kubernetes & Containers",
+      "url": "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/"
+    },
+    {
+      "id": "9406ba25135fb6e98f64",
+      "published_at": "2026-12-03T23:55:00Z",
+      "source_id": "google",
+      "source_name": "Google Cloud Security",
+      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+      "topic": "Threat Detection & Response",
+      "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/"
+    },
     {
       "id": "187131537d4032e10330",
       "published_at": "2026-12-03T23:27:00Z",
@@ -108,6 +189,15 @@
       "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
       "topic": "Cloud Security",
       "url": "https://www.wiz.io/blog/introducing-wiz-for-saas-security"
+    },
+    {
+      "id": "8deebd6bdf45b270e8c6",
+      "published_at": "2026-12-01T22:16:05Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "Defending at Machine Speed Against AI-Driven Cyberattacks",
+      "topic": "Threat Detection & Response",
+      "url": "https://cloudsecurityalliance.org/articles/defending-at-machine-speed-against-ai-driven-cyberattacks"
     },
     {
       "id": "957fb0a5273cc0d82def",
@@ -614,15 +704,6 @@
       "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/"
     },
     {
-      "id": "3d69e83d5307adc8a9f0",
-      "published_at": "2026-11-20T17:30:13Z",
-      "source_id": "aws",
-      "source_name": "AWS Security Blog",
-      "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
-      "topic": "Threat Detection & Response",
-      "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
-    },
-    {
       "id": "3a83bf773d36cc92d4a8",
       "published_at": "2026-11-20T17:00:00Z",
       "source_id": "google",
@@ -675,15 +756,6 @@
       "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
       "topic": "Vulnerabilities & Exposure",
       "url": "https://blog.cloudflare.com/nginx2root/"
-    },
-    {
-      "id": "52dfa5fdb2d5c01c0e72",
-      "published_at": "2026-11-19T22:31:34Z",
-      "source_id": "aws",
-      "source_name": "AWS Security Blog",
-      "title": "Your AWS Security, Identity, and Governance guide to re:Invent 2026",
-      "topic": "Identity & Access",
-      "url": "https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/"
     },
     {
       "id": "3e704be45188c0e83e98",
@@ -893,6 +965,15 @@
       "url": "https://cloudsecurityalliance.org/articles/testing-ai-systems-why-static-prompt-lists-miss-what-really-matters"
     },
     {
+      "id": "f30f2838107f3325e98b",
+      "published_at": "2026-11-17T20:09:21Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "FedRAMP 20x in 2027: What Cloud Service Providers Need to Know",
+      "topic": "Cloud Security",
+      "url": "https://cloudsecurityalliance.org/articles/fedramp-20x-in-2027-what-cloud-service-providers-need-to-know"
+    },
+    {
       "id": "1be33a89565330f1dc19",
       "published_at": "2026-11-17T20:09:07Z",
       "source_id": "csa",
@@ -1001,24 +1082,6 @@
       "url": "https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they"
     },
     {
-      "id": "9b1e6cf6a056bbc3a131",
-      "published_at": "2026-11-16T18:32:40Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "RiskRubric v2 Is Live: Know the Risk Before You Deploy",
-      "topic": "Cloud Security",
-      "url": "https://cloudsecurityalliance.org/articles/riskrubric-v2-is-live-know-the-risk-before-you-deploy"
-    },
-    {
-      "id": "6d4503012c3cd1deda74",
-      "published_at": "2026-11-16T18:11:54Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "The AI Threat Landscape in 2026: What You Need to Know",
-      "topic": "Identity & Access",
-      "url": "https://cloudsecurityalliance.org/articles/the-ai-threat-landscape-in-2026-what-you-need-to-know"
-    },
-    {
       "id": "ca7ece9d7cb7dca51a34",
       "published_at": "2026-11-16T17:02:41Z",
       "source_id": "wiz",
@@ -1082,15 +1145,6 @@
       "url": "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html"
     },
     {
-      "id": "85c5a654f508c29f0850",
-      "published_at": "2026-11-12T18:32:24Z",
-      "source_id": "wiz",
-      "source_name": "Wiz Cloud Security",
-      "title": "ASPM in the AI Era Part 3: Fixing Risk at the Speed of Code",
-      "topic": "Cloud Security",
-      "url": "https://www.wiz.io/blog/aspm-ai-era-pt-3-fixing-risk-code-speed"
-    },
-    {
       "id": "09a18f5f21c65ee43055",
       "published_at": "2026-11-12T17:00:00Z",
       "source_id": "google",
@@ -1143,15 +1197,6 @@
       "title": "Attacker Used 4,837 Hijacked GitHub Accounts to Run a CI Secret Stealer in 1,806+ Repositories",
       "topic": "Identity & Access",
       "url": "https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html"
-    },
-    {
-      "id": "15b8bc87030ff1085488",
-      "published_at": "2026-11-11T23:37:01Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "Cloud Security Alliance Announces Winners of 2026 Pitchapalooza",
-      "topic": "Cloud Security",
-      "url": "https://cloudsecurityalliance.org/articles/cloud-security-alliance-announces-winners-of-2026-pitchapalooza"
     },
     {
       "id": "99d239565756098b9428",
@@ -1215,24 +1260,6 @@
       "title": "Over a Dozen Organizations Hit in Qubole Supply Chain Attack",
       "topic": "Identity & Access",
       "url": "https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/"
-    },
-    {
-      "id": "f0d40b6eb5cac62ee86c",
-      "published_at": "2026-11-10T06:44:36Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "N-able Takes N-central Cloud Offline After Researcher Discloses 33 Zero-Days with PoC Exploits",
-      "topic": "Identity & Access",
-      "url": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html"
-    },
-    {
-      "id": "ee5e2ceda03abe1e3e50",
-      "published_at": "2026-11-09T17:51:21Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "Hackers Exploit Qubole's Trusted AWS Access to Breach Customer Accounts and Steal Data",
-      "topic": "Identity & Access",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html"
     },
     {
       "id": "eb25aaef376a9a0f68c7",
@@ -1541,15 +1568,6 @@
       "url": "https://blog.cloudflare.com/php-vulnerabilities-waf-protection/"
     },
     {
-      "id": "432ab01849e05736a661",
-      "published_at": "2026-10-21T11:30:00Z",
-      "source_id": "google",
-      "source_name": "Google Cloud Security",
-      "title": "Hardware-backed security at global scale: Confidential G4 with NVIDIA Blackwell is GA",
-      "topic": "Kubernetes & Containers",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/confidential-g4-gpus-are-ga/"
-    },
-    {
       "id": "d3583521232ef9054f38",
       "published_at": "2026-10-21T09:01:24Z",
       "source_id": "tenable",
@@ -1799,7 +1817,7 @@
       "error": null,
       "feed_url": "https://aws.amazon.com/blogs/security/feed/",
       "id": "aws",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "AWS Security Blog",
       "site_url": "https://aws.amazon.com/blogs/security/",
       "status": "ok"
@@ -1808,7 +1826,7 @@
       "error": null,
       "feed_url": "https://cloudblog.withgoogle.com/products/identity-security/rss/",
       "id": "google",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Google Cloud Security",
       "site_url": "https://cloud.google.com/blog/products/identity-security/",
       "status": "ok"
@@ -1817,7 +1835,7 @@
       "error": null,
       "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "id": "microsoft",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Microsoft Security",
       "site_url": "https://www.microsoft.com/en-us/security/blog/",
       "status": "ok"
@@ -1826,7 +1844,7 @@
       "error": null,
       "feed_url": "https://www.wiz.io/feed/rss.xml",
       "id": "wiz",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Wiz Cloud Security",
       "site_url": "https://www.wiz.io/blog",
       "status": "ok"
@@ -1835,7 +1853,7 @@
       "error": null,
       "feed_url": "https://securitylabs.datadoghq.com/rss/feed.xml",
       "id": "datadog",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Datadog Security Labs",
       "site_url": "https://securitylabs.datadoghq.com/",
       "status": "ok"
@@ -1844,7 +1862,7 @@
       "error": null,
       "feed_url": "https://www.aquasec.com/feed/",
       "id": "aqua",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Aqua Security",
       "site_url": "https://www.aquasec.com/blog/",
       "status": "ok"
@@ -1853,7 +1871,7 @@
       "error": null,
       "feed_url": "https://www.sysdig.com/blog/rss.xml",
       "id": "sysdig",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Sysdig Threat Research",
       "site_url": "https://www.sysdig.com/blog",
       "status": "ok"
@@ -1862,7 +1880,7 @@
       "error": null,
       "feed_url": "https://unit42.paloaltonetworks.com/feed/",
       "id": "unit42",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Palo Alto Networks Unit 42",
       "site_url": "https://unit42.paloaltonetworks.com/",
       "status": "ok"
@@ -1871,7 +1889,7 @@
       "error": null,
       "feed_url": "https://blog.cloudflare.com/rss/",
       "id": "cloudflare",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Cloudflare Security",
       "site_url": "https://blog.cloudflare.com/",
       "status": "ok"
@@ -1880,7 +1898,7 @@
       "error": null,
       "feed_url": "https://www.sentinelone.com/labs/feed/",
       "id": "sentinellabs",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "SentinelLabs",
       "site_url": "https://www.sentinelone.com/labs/",
       "status": "ok"
@@ -1889,7 +1907,7 @@
       "error": null,
       "feed_url": "https://snyk.io/blog/feed/",
       "id": "snyk",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Snyk Security Research",
       "site_url": "https://snyk.io/blog/",
       "status": "ok"
@@ -1898,7 +1916,7 @@
       "error": null,
       "feed_url": "https://sonraisecurity.com/feed/",
       "id": "sonrai",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Sonrai Security",
       "site_url": "https://sonraisecurity.com/blog/",
       "status": "ok"
@@ -1907,7 +1925,7 @@
       "error": null,
       "feed_url": "https://www.tenable.com/blog/feed",
       "id": "tenable",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Tenable Research",
       "site_url": "https://www.tenable.com/blog",
       "status": "ok"
@@ -1916,7 +1934,7 @@
       "error": null,
       "feed_url": "https://www.crowdstrike.com/en-us/blog/feed",
       "id": "crowdstrike",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "CrowdStrike",
       "site_url": "https://www.crowdstrike.com/en-us/blog/",
       "status": "ok"
@@ -1925,7 +1943,7 @@
       "error": null,
       "feed_url": "https://blog.trailofbits.com/index.xml",
       "id": "trailofbits",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Trail of Bits",
       "site_url": "https://blog.trailofbits.com/",
       "status": "ok"
@@ -1934,7 +1952,7 @@
       "error": null,
       "feed_url": "https://cloudsecurityalliance.org/feed/",
       "id": "csa",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "Cloud Security Alliance",
       "site_url": "https://cloudsecurityalliance.org/blog",
       "status": "ok"
@@ -1943,7 +1961,7 @@
       "error": null,
       "feed_url": "https://www.securityweek.com/feed/",
       "id": "securityweek",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "SecurityWeek",
       "site_url": "https://www.securityweek.com/",
       "status": "ok"
@@ -1952,12 +1970,12 @@
       "error": null,
       "feed_url": "https://feeds.feedburner.com/TheHackersNews",
       "id": "hackernews",
-      "last_success_at": "2026-12-04T01:19:56Z",
+      "last_success_at": "2026-12-05T08:12:47Z",
       "name": "The Hacker News",
       "site_url": "https://thehackernews.com/",
       "status": "ok"
     }
   ],
-  "updated_at": "2026-12-04T01:19:56Z",
+  "updated_at": "2026-12-05T08:12:47Z",
   "version": 1
 }

@@ -7,8 +7,98 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 01:19:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:12:47 GMT</lastBuildDate>
     <item>
+  <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
+  <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</guid>
+  <pubDate>Sat, 05 Dec 2026 05:51:09 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Introducing AWS Credential Daemon</title>
+  <link>https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/</guid>
+  <pubDate>Fri, 04 Dec 2026 21:57:05 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Cybersecurity Community Calls for Faster Transition to Post-Quantum Cryptography</title>
+  <link>https://cloudsecurityalliance.org/articles/cybersecurity-community-calls-for-faster-transition-to-post-quantum-cryptography</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/cybersecurity-community-calls-for-faster-transition-to-post-quantum-cryptography</guid>
+  <pubDate>Fri, 04 Dec 2026 21:05:18 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
+  <title>AWS IAM now gives each AI agent and workload its own identity (preview)</title>
+  <link>https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/</guid>
+  <pubDate>Fri, 04 Dec 2026 18:03:27 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?</title>
+  <link>https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/</link>
+  <guid isPermaLink="true">https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/</guid>
+  <pubDate>Fri, 04 Dec 2026 14:34:28 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
+  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
+</item>
+
+<item>
+  <title>Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available</title>
+  <link>https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available</guid>
+  <pubDate>Fri, 04 Dec 2026 13:00:01 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
+  <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</guid>
+  <pubDate>Fri, 04 Dec 2026 11:36:14 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>NSA Advises Inventorying Your Cryptography First: Here&#39;s How to Start Today</title>
+  <link>https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/</link>
+  <guid isPermaLink="true">https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/</guid>
+  <pubDate>Fri, 04 Dec 2026 04:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Snyk Security Research. Read the original article at the publisher.</description>
+  <source url="https://snyk.io/blog/feed/">Snyk Security Research</source>
+</item>
+
+<item>
+  <title>Moving to post-quantum cryptography: How enterprises can prepare now</title>
+  <link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
+  <pubDate>Thu, 03 Dec 2026 23:55:00 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
   <title>Assess your post-quantum readiness with Tenable One</title>
   <link>https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one</guid>
@@ -126,6 +216,16 @@
   <category>Cloud Security</category>
   <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
   <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Defending at Machine Speed Against AI-Driven Cyberattacks</title>
+  <link>https://cloudsecurityalliance.org/articles/defending-at-machine-speed-against-ai-driven-cyberattacks</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/defending-at-machine-speed-against-ai-driven-cyberattacks</guid>
+  <pubDate>Tue, 01 Dec 2026 22:16:05 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -689,16 +789,6 @@
 </item>
 
 <item>
-  <title>Chinese-nexus actor’s Cairn AI agents found a zero-day on their own</title>
-  <link>https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/</guid>
-  <pubDate>Fri, 20 Nov 2026 17:30:13 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>How to simplify cloud access with Unified Access Policies, now in preview</title>
   <link>https://cloud.google.com/blog/products/identity-security/how-to-simplify-cloud-access-with-unified-access-policies/</link>
   <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-to-simplify-cloud-access-with-unified-access-policies/</guid>
@@ -756,16 +846,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Your AWS Security, Identity, and Governance guide to re:Invent 2026</title>
-  <link>https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/</guid>
-  <pubDate>Thu, 19 Nov 2026 22:31:34 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 </item>
 
 <item>
@@ -999,6 +1079,16 @@
 </item>
 
 <item>
+  <title>FedRAMP 20x in 2027: What Cloud Service Providers Need to Know</title>
+  <link>https://cloudsecurityalliance.org/articles/fedramp-20x-in-2027-what-cloud-service-providers-need-to-know</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/fedramp-20x-in-2027-what-cloud-service-providers-need-to-know</guid>
+  <pubDate>Tue, 17 Nov 2026 20:09:21 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>AI Agents Have Never Had More Access. Most Teams Still Can&#39;t Tell You What Their Agents Will Do With It.</title>
   <link>https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</guid>
@@ -1119,26 +1209,6 @@
 </item>
 
 <item>
-  <title>RiskRubric v2 Is Live: Know the Risk Before You Deploy</title>
-  <link>https://cloudsecurityalliance.org/articles/riskrubric-v2-is-live-know-the-risk-before-you-deploy</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/riskrubric-v2-is-live-know-the-risk-before-you-deploy</guid>
-  <pubDate>Mon, 16 Nov 2026 18:32:40 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>The AI Threat Landscape in 2026: What You Need to Know</title>
-  <link>https://cloudsecurityalliance.org/articles/the-ai-threat-landscape-in-2026-what-you-need-to-know</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-ai-threat-landscape-in-2026-what-you-need-to-know</guid>
-  <pubDate>Mon, 16 Nov 2026 18:11:54 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Introducing the Wiz AI Security Agent</title>
   <link>https://www.wiz.io/blog/introducing-wiz-ai-security-agent</link>
   <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-ai-security-agent</guid>
@@ -1209,16 +1279,6 @@
 </item>
 
 <item>
-  <title>ASPM in the AI Era Part 3: Fixing Risk at the Speed of Code</title>
-  <link>https://www.wiz.io/blog/aspm-ai-era-pt-3-fixing-risk-code-speed</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/aspm-ai-era-pt-3-fixing-risk-code-speed</guid>
-  <pubDate>Thu, 12 Nov 2026 18:32:24 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>Autonomous defense at cloud speed with SentinelOne and Google Security Operations</title>
   <link>https://cloud.google.com/blog/topics/partners/autonomous-defense-at-cloud-speed-with-sentinelone-and-google-security-operations/</link>
   <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/autonomous-defense-at-cloud-speed-with-sentinelone-and-google-security-operations/</guid>
@@ -1276,16 +1336,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>Cloud Security Alliance Announces Winners of 2026 Pitchapalooza</title>
-  <link>https://cloudsecurityalliance.org/articles/cloud-security-alliance-announces-winners-of-2026-pitchapalooza</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/cloud-security-alliance-announces-winners-of-2026-pitchapalooza</guid>
-  <pubDate>Wed, 11 Nov 2026 23:37:01 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1356,26 +1406,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>N-able Takes N-central Cloud Offline After Researcher Discloses 33 Zero-Days with PoC Exploits</title>
-  <link>https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html</guid>
-  <pubDate>Tue, 10 Nov 2026 06:44:36 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>Hackers Exploit Qubole&#39;s Trusted AWS Access to Breach Customer Accounts and Steal Data</title>
-  <link>https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html</guid>
-  <pubDate>Mon, 09 Nov 2026 17:51:21 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1716,16 +1746,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Hardware-backed security at global scale: Confidential G4 with NVIDIA Blackwell is GA</title>
-  <link>https://cloud.google.com/blog/topics/ai-infrastructure/confidential-g4-gpus-are-ga/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/confidential-g4-gpus-are-ga/</guid>
-  <pubDate>Wed, 21 Oct 2026 11:30:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
 </item>
 
 <item>
