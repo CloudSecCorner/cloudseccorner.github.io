@@ -7,8 +7,18 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 08:12:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:58:07 GMT</lastBuildDate>
     <item>
+  <title>The State of Cybersecurity in the Age of AI</title>
+  <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</guid>
+  <pubDate>Sat, 05 Dec 2026 11:16:48 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
   <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
   <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</guid>
@@ -1333,16 +1343,6 @@
   <link>https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html</guid>
   <pubDate>Thu, 12 Nov 2026 06:42:47 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets</title>
-  <link>https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</guid>
-  <pubDate>Wed, 11 Nov 2026 15:34:27 GMT</pubDate>
   <category>Identity &amp; Access</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
