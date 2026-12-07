@@ -7,7 +7,7 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 07:58:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:44:37 GMT</lastBuildDate>
     <item>
   <title>The State of Cybersecurity in the Age of AI</title>
   <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
@@ -2004,16 +2004,6 @@
   <guid isPermaLink="true">https://www.sysdig.com/blog/machine-speed-hold-the-ai-hand-rolled-marimo-cve-2026-39987-exploit</guid>
   <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
   <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
-  <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
-</item>
-
-<item>
-  <title>How runtime insights helps with container security</title>
-  <link>https://www.sysdig.com/blog/how-runtime-insights-help-with-container-security</link>
-  <guid isPermaLink="true">https://www.sysdig.com/blog/how-runtime-insights-help-with-container-security</guid>
-  <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
   <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
 </item>
