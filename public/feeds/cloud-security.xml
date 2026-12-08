@@ -7,8 +7,98 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 08:44:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:07:00 GMT</lastBuildDate>
     <item>
+  <title>HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack</title>
+  <link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</guid>
+  <pubDate>Tue, 08 Dec 2026 08:48:17 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Using ML-KEM keys in AWS KMS to replace RSA encryption</title>
+  <link>https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/</guid>
+  <pubDate>Mon, 07 Dec 2026 20:04:04 GMT</pubDate>
+  <category>Data Protection</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>The Threat Landscape Has Evolved. So Has Australia’s Cyber Resilience Playbook.</title>
+  <link>https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience</guid>
+  <pubDate>Mon, 07 Dec 2026 19:27:53 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Top AWS re:Invent Announcements for Security Teams in 2026</title>
+  <link>https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026</guid>
+  <pubDate>Mon, 07 Dec 2026 17:22:10 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS</title>
+  <link>https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/</guid>
+  <pubDate>Mon, 07 Dec 2026 17:08:17 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Don&#39;t wait for the patch: how to find your risk before vendor coverage arrives</title>
+  <link>https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk</guid>
+  <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>CISA Adds Exploited Azure API Management Vulnerability to KEV</title>
+  <link>https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/</guid>
+  <pubDate>Mon, 07 Dec 2026 11:03:36 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Age of Entitlement: Securing Entra&#39;s access packages</title>
+  <link>https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/</link>
+  <guid isPermaLink="true">https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/</guid>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
+  <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
+</item>
+
+<item>
+  <title>CSO Awards Names Cloud Security Alliance’s AI Security Maturity Model (AISMM) as 2027 Winner</title>
+  <link>https://cloudsecurityalliance.org/articles/cso-awards-names-cloud-security-alliance-ai-security-maturity-model-as-2027-winner</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/cso-awards-names-cloud-security-alliance-ai-security-maturity-model-as-2027-winner</guid>
+  <pubDate>Sun, 06 Dec 2026 18:41:12 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>The State of Cybersecurity in the Age of AI</title>
   <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</guid>
@@ -679,16 +769,6 @@
 </item>
 
 <item>
-  <title>Protect identity data with point-in-time recovery in Amazon Cognito</title>
-  <link>https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/</guid>
-  <pubDate>Mon, 23 Nov 2026 16:43:50 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms</title>
   <link>https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/</link>
   <guid isPermaLink="true">https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/</guid>
@@ -756,16 +836,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>Scope down permissions of existing sessions using AWS STS GetScopedCredentials</title>
-  <link>https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/</guid>
-  <pubDate>Fri, 20 Nov 2026 22:57:22 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 </item>
 
 <item>
@@ -1099,6 +1169,16 @@
 </item>
 
 <item>
+  <title>The DLP Visibility Gap: Can You Truly See GenAI Data Risks?</title>
+  <link>https://cloudsecurityalliance.org/articles/the-dlp-visibility-gap-can-you-truly-see-genai-data-risks</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-dlp-visibility-gap-can-you-truly-see-genai-data-risks</guid>
+  <pubDate>Tue, 17 Nov 2026 20:09:10 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>AI Agents Have Never Had More Access. Most Teams Still Can&#39;t Tell You What Their Agents Will Do With It.</title>
   <link>https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</guid>
@@ -1199,36 +1279,6 @@
 </item>
 
 <item>
-  <title>AI Governance Is Cloud Governance: From Posture to Proof</title>
-  <link>https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof</guid>
-  <pubDate>Mon, 16 Nov 2026 18:40:03 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>CSA STAR for AI Certifications: What are They?</title>
-  <link>https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they</guid>
-  <pubDate>Mon, 16 Nov 2026 18:39:05 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>Introducing the Wiz AI Security Agent</title>
-  <link>https://www.wiz.io/blog/introducing-wiz-ai-security-agent</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-ai-security-agent</guid>
-  <pubDate>Mon, 16 Nov 2026 17:02:41 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>Inside the new Google Cloud Data Boundary experience</title>
   <link>https://cloud.google.com/blog/products/identity-security/inside-the-new-data-boundary-experience/</link>
   <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/inside-the-new-data-boundary-experience/</guid>
@@ -1256,16 +1306,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>The Green Agent POV: Formulating the Fix for an Exposed Container with Sensitive Data Access</title>
-  <link>https://www.wiz.io/blog/inside-green-agent-investigation</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/inside-green-agent-investigation</guid>
-  <pubDate>Fri, 13 Nov 2026 17:05:02 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1336,16 +1376,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>Attacker Used 4,837 Hijacked GitHub Accounts to Run a CI Secret Stealer in 1,806+ Repositories</title>
-  <link>https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html</guid>
-  <pubDate>Thu, 12 Nov 2026 06:42:47 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
