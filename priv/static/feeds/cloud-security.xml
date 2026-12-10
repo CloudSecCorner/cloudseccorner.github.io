@@ -7,8 +7,138 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 11:50:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:42:55 GMT</lastBuildDate>
     <item>
+  <title>Log4Shell 5 years later: What we learned, and what we’re still getting wrong</title>
+  <link>https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</guid>
+  <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Introducing Cloud Workload Security: A policy check before cloud changes</title>
+  <link>https://blog.cloudflare.com/introducing-cloud-workload-security/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/introducing-cloud-workload-security/</guid>
+  <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Meet Wiz Dev Companion, security that works inside your coding agent</title>
+  <link>https://www.wiz.io/blog/introducing-wiz-dev-companion</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-dev-companion</guid>
+  <pubDate>Thu, 10 Dec 2026 13:29:24 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>How Is Aquasec Expanding AI Agent Security with Governance, Visibility and Runtime Control?</title>
+  <link>https://www.aquasec.com/blog/ai-agent-security-runtime-control/</link>
+  <guid isPermaLink="true">https://www.aquasec.com/blog/ai-agent-security-runtime-control/</guid>
+  <pubDate>Thu, 10 Dec 2026 13:20:59 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
+  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
+</item>
+
+<item>
+  <title>Xage Security Raises $65 Million to Expand Zero Trust Platform</title>
+  <link>https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/</guid>
+  <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
+  <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
+  <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>AWS re:Invent reCap: Agent-ready IAM is the urgent need</title>
+  <link>https://sonraisecurity.com/blog/aws-reinvent-recap-agent-ready-iam-is-the-urgent-need/</link>
+  <guid isPermaLink="true">https://sonraisecurity.com/blog/aws-reinvent-recap-agent-ready-iam-is-the-urgent-need/</guid>
+  <pubDate>Wed, 09 Dec 2026 16:14:36 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Sonrai Security. Read the original article at the publisher.</description>
+  <source url="https://sonraisecurity.com/feed/">Sonrai Security</source>
+</item>
+
+<item>
+  <title>Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX</title>
+  <link>https://www.wiz.io/blog/wiz-openvex</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-openvex</guid>
+  <pubDate>Wed, 09 Dec 2026 14:42:29 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Scaling the Gemini agent for every business</title>
+  <link>https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</guid>
+  <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Why Cloudflare supports Freedom House&#39;s Freedom on the Net</title>
+  <link>https://blog.cloudflare.com/freedom-on-the-net/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/freedom-on-the-net/</guid>
+  <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
+  <link>https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</guid>
+  <pubDate>Wed, 09 Dec 2026 12:40:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework</title>
+  <link>https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</guid>
+  <pubDate>Wed, 09 Dec 2026 12:04:16 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know</title>
+  <link>https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability</guid>
+  <pubDate>Wed, 09 Dec 2026 11:55:05 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
   <title>Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</title>
   <link>https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html</guid>
@@ -106,6 +236,16 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Critical Infrastructure Orgs Face Heightened Cyber Risk from Nation-State Groups, AI Threats</title>
+  <link>https://cloudsecurityalliance.org/articles/critical-infrastructure-orgs-face-heightened-cyber-risk-from-nation-state-groups-ai-threats</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/critical-infrastructure-orgs-face-heightened-cyber-risk-from-nation-state-groups-ai-threats</guid>
+  <pubDate>Tue, 08 Dec 2026 01:54:35 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -999,16 +1139,6 @@
 </item>
 
 <item>
-  <title>phpAfterShell and Critical PHP RCE Vulnerabilities: Everything You Need To Know</title>
-  <link>https://www.wiz.io/blog/phpaftershell-critical-php-rce-vulnerabilities-cve-2026-126714</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/phpaftershell-critical-php-rce-vulnerabilities-cve-2026-126714</guid>
-  <pubDate>Thu, 19 Nov 2026 21:46:23 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>Identity context is essential for exposure management: Tenable One adds ways to bring in identity security data</title>
   <link>https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</guid>
@@ -1096,16 +1226,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007</title>
-  <link>https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities</guid>
-  <pubDate>Wed, 18 Nov 2026 15:13:20 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1199,13 +1319,13 @@
 </item>
 
 <item>
-  <title>CVE-2026-114938 OpenJDK RCE (Java4Shell): Everything You Need to Know</title>
-  <link>https://www.wiz.io/blog/cve-2026-114938-rce-java4shell-openjdk</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/cve-2026-114938-rce-java4shell-openjdk</guid>
-  <pubDate>Tue, 17 Nov 2026 22:29:57 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+  <title>MAESTRO Is Now the De Facto Industry Standard for Agentic AI Threat Modeling</title>
+  <link>https://cloudsecurityalliance.org/articles/maestro-is-now-the-de-facto-industry-standard-for-agentic-ai-threat-modeling</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/maestro-is-now-the-de-facto-industry-standard-for-agentic-ai-threat-modeling</guid>
+  <pubDate>Tue, 17 Nov 2026 20:09:53 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1289,26 +1409,6 @@
 </item>
 
 <item>
-  <title>When AI Finds Vulnerabilities Faster Than We Can Trust Them</title>
-  <link>https://cloudsecurityalliance.org/articles/when-ai-finds-vulnerabilities-faster-than-we-can-trust-them</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/when-ai-finds-vulnerabilities-faster-than-we-can-trust-them</guid>
-  <pubDate>Tue, 17 Nov 2026 20:08:09 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>How Operationalizing AI Governance Helps Securely Scale Enterprise AI Adoption</title>
-  <link>https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption</guid>
-  <pubDate>Tue, 17 Nov 2026 20:08:04 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin</title>
   <link>https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</guid>
@@ -1373,16 +1473,6 @@
   <link>https://thehackernews.com/2026/11/new-mior-and-skyfall-attacks-let-rogue.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/new-mior-and-skyfall-attacks-let-rogue.html</guid>
   <pubDate>Fri, 13 Nov 2026 15:27:05 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls</title>
-  <link>https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</guid>
-  <pubDate>Fri, 13 Nov 2026 14:28:58 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
@@ -1679,16 +1769,6 @@
 </item>
 
 <item>
-  <title>Scale agents securely with IAM Helper Agent Skills and MCP Tools</title>
-  <link>https://cloud.google.com/blog/products/identity-security/scale-agents-securely-with-iam-helper-agent-skills-and-mcp-tools/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/scale-agents-securely-with-iam-helper-agent-skills-and-mcp-tools/</guid>
-  <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
   <title>HTTP2Shell Vulnerability: How Should Security Teams Assess and Reduce Exposure?</title>
   <link>https://www.aquasec.com/blog/http2shell-vulnerability-how-should-security-teams-assess-and-reduce-exposure/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/http2shell-vulnerability-how-should-security-teams-assess-and-reduce-exposure/</guid>
@@ -1809,16 +1889,6 @@
 </item>
 
 <item>
-  <title>php2shell (CVE-2026-109618, CVE-2026-109619): Frequently asked questions about critical PHP remote code execution vulnerabilities</title>
-  <link>https://www.tenable.com/blog/php2shell-cve-2026-109618-cve-2026-109619-frequently-asked-questions-about-critical-php-remote</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/php2shell-cve-2026-109618-cve-2026-109619-frequently-asked-questions-about-critical-php-remote</guid>
-  <pubDate>Wed, 21 Oct 2026 09:01:24 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
   <title>LiteLLM supply chain compromise: What you need to know</title>
   <link>https://securitylabs.datadoghq.com/articles/litellm-compromised-pypi-docker/</link>
   <guid isPermaLink="true">https://securitylabs.datadoghq.com/articles/litellm-compromised-pypi-docker/</guid>
@@ -1826,16 +1896,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
   <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
-</item>
-
-<item>
-  <title>8 eMudhra certificates are compromised. Here&#39;s what you need to know</title>
-  <link>https://blog.cloudflare.com/emudhra-certificate-compromise/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/emudhra-certificate-compromise/</guid>
-  <pubDate>Tue, 20 Oct 2026 22:20:16 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
 </item>
 
 <item>
@@ -1856,16 +1916,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
   <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
-</item>
-
-<item>
-  <title>Unmasking the robots: Why it’s critical to discover AI agent identities and how Tenable helps you secure them</title>
-  <link>https://www.tenable.com/blog/secure-ai-agent-identities-microsoft-entra-agent-id-tenable-one</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/secure-ai-agent-identities-microsoft-entra-agent-id-tenable-one</guid>
-  <pubDate>Mon, 19 Oct 2026 13:17:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
 
 <item>
@@ -2054,16 +2104,6 @@
   <guid isPermaLink="true">https://www.sysdig.com/blog/closing-the-cloud-security-gap-with-runtime-security</guid>
   <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
-  <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
-</item>
-
-<item>
-  <title>Machine speed, hold the AI: Hand-rolled marimo CVE-2026-39987 exploit</title>
-  <link>https://www.sysdig.com/blog/machine-speed-hold-the-ai-hand-rolled-marimo-cve-2026-39987-exploit</link>
-  <guid isPermaLink="true">https://www.sysdig.com/blog/machine-speed-hold-the-ai-hand-rolled-marimo-cve-2026-39987-exploit</guid>
-  <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
   <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
 </item>
