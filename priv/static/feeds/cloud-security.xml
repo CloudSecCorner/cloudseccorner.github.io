@@ -7,8 +7,98 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 14:42:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:36:33 GMT</lastBuildDate>
     <item>
+  <title>Integrate Aquasec and JFrog Artifactory for Automated Container Image Security</title>
+  <link>https://www.aquasec.com/blog/integrate-aquasec-and-jfrog-artifactory-for-automated-container-image-security/</link>
+  <guid isPermaLink="true">https://www.aquasec.com/blog/integrate-aquasec-and-jfrog-artifactory-for-automated-container-image-security/</guid>
+  <pubDate>Fri, 11 Dec 2026 14:19:42 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
+  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
+</item>
+
+<item>
+  <title>Introducing Wiz Supply Chain Gateway</title>
+  <link>https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway</guid>
+  <pubDate>Fri, 11 Dec 2026 14:08:14 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>How critical infrastructure organizations can withstand, contain, and recover from AI-based threats</title>
+  <link>https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa</guid>
+  <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route</title>
+  <link>https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/</guid>
+  <pubDate>Fri, 11 Dec 2026 09:33:14 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
+  <link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</guid>
+  <pubDate>Fri, 11 Dec 2026 07:06:30 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band</title>
+  <link>https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:31 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment</title>
+  <link>https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/</guid>
+  <pubDate>Thu, 10 Dec 2026 18:30:33 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>SOC 2 Is Getting an Update: What the Revised Trust Services Criteria Mean for Your Organization</title>
+  <link>https://cloudsecurityalliance.org/articles/soc-2-is-getting-an-update-what-the-revised-trust-services-criteria-mean-for-your-organization</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/soc-2-is-getting-an-update-what-the-revised-trust-services-criteria-mean-for-your-organization</guid>
+  <pubDate>Thu, 10 Dec 2026 17:26:35 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
+  <title>Securing the agentic supply chain with VirusTotal and Wiz</title>
+  <link>https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/</guid>
+  <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
   <title>Log4Shell 5 years later: What we learned, and what we’re still getting wrong</title>
   <link>https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</guid>
@@ -129,7 +219,7 @@
 </item>
 
 <item>
-  <title>NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know</title>
+  <title>NemesIIS and IIS2Bleed - IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know</title>
   <link>https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability</link>
   <guid isPermaLink="true">https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability</guid>
   <pubDate>Wed, 09 Dec 2026 11:55:05 GMT</pubDate>
@@ -939,16 +1029,6 @@
 </item>
 
 <item>
-  <title>Know the identity behind the role: Authorize and audit with trusted identity propagation</title>
-  <link>https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation/</guid>
-  <pubDate>Tue, 24 Nov 2026 02:52:38 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>How to Mitigate the Risk from AI-Generated Apps Built by Your &#39;Citizen Coder&#39; Employees</title>
   <link>https://cloudsecurityalliance.org/articles/how-to-mitigate-the-risk-from-ai-generated-apps-built-by-your-citizen-coder-employees</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/how-to-mitigate-the-risk-from-ai-generated-apps-built-by-your-citizen-coder-employees</guid>
@@ -996,16 +1076,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>Agentic Attacks: In The Wild</title>
-  <link>https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</guid>
-  <pubDate>Mon, 23 Nov 2026 14:46:19 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1399,16 +1469,6 @@
 </item>
 
 <item>
-  <title>When Valid Agent Actions Become a Security Incident: Governing AI Agents at Machine Speed</title>
-  <link>https://cloudsecurityalliance.org/articles/when-valid-agent-actions-become-a-security-incident-governing-ai-agents-at-machine-speed</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/when-valid-agent-actions-become-a-security-incident-governing-ai-agents-at-machine-speed</guid>
-  <pubDate>Tue, 17 Nov 2026 20:08:24 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin</title>
   <link>https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</guid>
@@ -1463,16 +1523,6 @@
   <link>https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</guid>
   <pubDate>Mon, 16 Nov 2026 07:34:21 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>New Mior and Skyfall Attacks Let Rogue Cloud Hosts Steal Secrets From AMD SEV-SNP VMs</title>
-  <link>https://thehackernews.com/2026/11/new-mior-and-skyfall-attacks-let-rogue.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/new-mior-and-skyfall-attacks-let-rogue.html</guid>
-  <pubDate>Fri, 13 Nov 2026 15:27:05 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
@@ -1739,16 +1789,6 @@
 </item>
 
 <item>
-  <title>Cloud CISO Perspectives: Introducing new $250,000 tier for Google Cloud VRP (Q&amp;A)</title>
-  <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-introducing-new-tier-for-google-cloud-vrp/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-introducing-new-tier-for-google-cloud-vrp/</guid>
-  <pubDate>Thu, 29 Oct 2026 16:00:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
   <title>Integrate Aquasec and Prometheus for Greater Visibility Into Runtime Security Operations</title>
   <link>https://www.aquasec.com/blog/integrate-aquasec-and-prometheus-for-greater-visibility-into-runtime-security-operations/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/integrate-aquasec-and-prometheus-for-greater-visibility-into-runtime-security-operations/</guid>
@@ -1809,16 +1849,6 @@
 </item>
 
 <item>
-  <title>Discover and remediate PHP2Shell exposure with Tenable</title>
-  <link>https://www.tenable.com/blog/discover-and-remediate-php2shell-exposure-with-tenable</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/discover-and-remediate-php2shell-exposure-with-tenable</guid>
-  <pubDate>Mon, 26 Oct 2026 19:48:07 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
   <title>Bringing post-quantum cryptography to geographically fenced key management</title>
   <link>https://blog.cloudflare.com/post-quantum-geo-key-manager/</link>
   <guid isPermaLink="true">https://blog.cloudflare.com/post-quantum-geo-key-manager/</guid>
@@ -1836,16 +1866,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Palo Alto Networks Unit 42. Read the original article at the publisher.</description>
   <source url="https://unit42.paloaltonetworks.com/feed/">Palo Alto Networks Unit 42</source>
-</item>
-
-<item>
-  <title>How to contain shadow AI, as it takes on multiple forms and spreads throughout your environment</title>
-  <link>https://www.tenable.com/blog/how-to-contain-shadow-ai-as-it-takes-on-multiple-forms-and-spreads-throughout-your-environment</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/how-to-contain-shadow-ai-as-it-takes-on-multiple-forms-and-spreads-throughout-your-environment</guid>
-  <pubDate>Thu, 22 Oct 2026 13:00:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
 
 <item>
