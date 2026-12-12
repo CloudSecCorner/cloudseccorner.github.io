@@ -7,8 +7,58 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 15:36:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:58:47 GMT</lastBuildDate>
     <item>
+  <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
+  <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</guid>
+  <pubDate>Sat, 12 Dec 2026 10:53:27 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Preparing for the Fourth Wave: The CSAI Foundation’s 2027 Agenda</title>
+  <link>https://cloudsecurityalliance.org/articles/preparing-for-the-fourth-wave-the-csai-foundation-s-2027-agenda-csa</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/preparing-for-the-fourth-wave-the-csai-foundation-s-2027-agenda-csa</guid>
+  <pubDate>Fri, 11 Dec 2026 22:08:11 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
+  <title>Practical steps to harden your cloud against machine-speed account takeover</title>
+  <link>https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/</guid>
+  <pubDate>Fri, 11 Dec 2026 18:20:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor</title>
+  <link>https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor</guid>
+  <pubDate>Fri, 11 Dec 2026 16:13:38 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Ahead of the deadline: How Cloudflare is upgrading your domain&#39;s cryptography</title>
+  <link>https://blog.cloudflare.com/pq-your-domain/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/pq-your-domain/</guid>
+  <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
   <title>Integrate Aquasec and JFrog Artifactory for Automated Container Image Security</title>
   <link>https://www.aquasec.com/blog/integrate-aquasec-and-jfrog-artifactory-for-automated-container-image-security/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/integrate-aquasec-and-jfrog-artifactory-for-automated-container-image-security/</guid>
@@ -213,7 +263,7 @@
   <link>https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</guid>
   <pubDate>Wed, 09 Dec 2026 12:04:16 GMT</pubDate>
-  <category>Identity &amp; Access</category>
+  <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
   <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
@@ -1009,16 +1059,6 @@
 </item>
 
 <item>
-  <title>Powering the OpenAI Daybreak Defense Factory with Wiz Security Intelligence</title>
-  <link>https://www.wiz.io/blog/wiz-openai-codex-integration</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-openai-codex-integration</guid>
-  <pubDate>Tue, 24 Nov 2026 13:00:03 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets</title>
   <link>https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html</guid>
@@ -1459,16 +1499,6 @@
 </item>
 
 <item>
-  <title>The Problem of Re-defining Human Value in the Agentic Age</title>
-  <link>https://cloudsecurityalliance.org/articles/the-problem-of-re-defining-human-value-in-the-agentic-age</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-problem-of-re-defining-human-value-in-the-agentic-age</guid>
-  <pubDate>Tue, 17 Nov 2026 20:08:43 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin</title>
   <link>https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</guid>
@@ -1516,16 +1546,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
   <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
-  <title>Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys</title>
-  <link>https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</guid>
-  <pubDate>Mon, 16 Nov 2026 07:34:21 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1696,16 +1716,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
   <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
-</item>
-
-<item>
-  <title>Helping you build and defend at machine-speed in the agentic era</title>
-  <link>https://cloud.google.com/blog/products/identity-security/helping-you-build-and-defend-at-machine-speed-in-the-agentic-era/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/helping-you-build-and-defend-at-machine-speed-in-the-agentic-era/</guid>
-  <pubDate>Wed, 04 Nov 2026 17:00:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
 </item>
 
 <item>
@@ -1893,16 +1903,6 @@
   <link>https://blog.cloudflare.com/full-transaction-waf/</link>
   <guid isPermaLink="true">https://blog.cloudflare.com/full-transaction-waf/</guid>
   <pubDate>Wed, 21 Oct 2026 14:10:42 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Cloudflare deploys protections against php2shell vulnerability</title>
-  <link>https://blog.cloudflare.com/php-vulnerabilities-waf-protection/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/php-vulnerabilities-waf-protection/</guid>
-  <pubDate>Wed, 21 Oct 2026 13:56:45 GMT</pubDate>
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
