@@ -7,8 +7,18 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 13:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:41:23 GMT</lastBuildDate>
     <item>
+  <title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
+  <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</guid>
+  <pubDate>Mon, 14 Dec 2026 11:40:03 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
   <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
   <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</guid>
@@ -686,6 +696,16 @@
   <category>Cloud Security</category>
   <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
   <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Drop Catch Domains: What They Are, Why They Matter, and How to Act</title>
+  <link>https://cloudsecurityalliance.org/articles/drop-catch-domains-what-they-are-why-they-matter-and-how-to-act</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/drop-catch-domains-what-they-are-why-they-matter-and-how-to-act</guid>
+  <pubDate>Tue, 01 Dec 2026 22:34:27 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1379,16 +1399,6 @@
 </item>
 
 <item>
-  <title>Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization</title>
-  <link>https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html</guid>
-  <pubDate>Wed, 18 Nov 2026 05:58:04 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>Is Your Digital Identity Ready for the Quantum Era?</title>
   <link>https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</guid>
@@ -1484,16 +1494,6 @@
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</guid>
   <pubDate>Tue, 17 Nov 2026 20:09:07 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>16,000+ Exposed Supabase Databases: The Security Risk of Cloud Misconfiguration</title>
-  <link>https://cloudsecurityalliance.org/articles/16-000-exposed-supabase-databases-the-security-risk-of-cloud-misconfiguration</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/16-000-exposed-supabase-databases-the-security-risk-of-cloud-misconfiguration</guid>
-  <pubDate>Tue, 17 Nov 2026 20:09:03 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
   <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
