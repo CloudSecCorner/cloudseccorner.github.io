@@ -7,8 +7,68 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 14:41:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:44:48 GMT</lastBuildDate>
     <item>
+  <title>Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook</title>
+  <link>https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/</guid>
+  <pubDate>Tue, 15 Dec 2026 18:21:22 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>How Should You Evaluate Runtime Security in AI Workloads?</title>
+  <link>https://www.aquasec.com/blog/runtime-security-evaluation-ai/</link>
+  <guid isPermaLink="true">https://www.aquasec.com/blog/runtime-security-evaluation-ai/</guid>
+  <pubDate>Tue, 15 Dec 2026 08:55:47 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
+  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
+</item>
+
+<item>
+  <title>White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help</title>
+  <link>https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</guid>
+  <pubDate>Mon, 14 Dec 2026 23:40:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP</title>
+  <link>https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/</guid>
+  <pubDate>Mon, 14 Dec 2026 20:05:50 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days</title>
+  <link>https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results</guid>
+  <pubDate>Mon, 14 Dec 2026 18:17:37 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
+  <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</guid>
+  <pubDate>Mon, 14 Dec 2026 15:37:39 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
   <title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
   <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</guid>
@@ -26,6 +86,16 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Beyond the Mythos Moment: Becoming Frontier Ready in 2027</title>
+  <link>https://cloudsecurityalliance.org/articles/beyond-the-mythos-moment-becoming-frontier-ready-in-2027</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/beyond-the-mythos-moment-becoming-frontier-ready-in-2027</guid>
+  <pubDate>Fri, 11 Dec 2026 22:28:26 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -699,6 +769,16 @@
 </item>
 
 <item>
+  <title>Securing AI: Analysis of the Complete Security Stack with Governance and Controls</title>
+  <link>https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls</guid>
+  <pubDate>Tue, 01 Dec 2026 22:35:39 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>Drop Catch Domains: What They Are, Why They Matter, and How to Act</title>
   <link>https://cloudsecurityalliance.org/articles/drop-catch-domains-what-they-are-why-they-matter-and-how-to-act</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/drop-catch-domains-what-they-are-why-they-matter-and-how-to-act</guid>
@@ -1024,36 +1104,6 @@
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/</guid>
   <pubDate>Tue, 24 Nov 2026 20:01:08 GMT</pubDate>
   <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
-  <title>“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR &amp; VER Event</title>
-  <link>https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways</guid>
-  <pubDate>Tue, 24 Nov 2026 18:36:13 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
-  <title>AWS completed its second ISO/IEC 42001:2023 surveillance audit</title>
-  <link>https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit/</guid>
-  <pubDate>Tue, 24 Nov 2026 18:32:21 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
-  <title>AWS achieves Spain’s national Limited Distribution (Difusión Limitada) and NATO Restricted accreditation in the AWS Europe (Spain) Region</title>
-  <link>https://aws.amazon.com/blogs/security/aws-achieves-spains-national-limited-distribution-difusion-limitada-and-nato-restricted-accreditation-in-the-aws-europe-spain-region/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/aws-achieves-spains-national-limited-distribution-difusion-limitada-and-nato-restricted-accreditation-in-the-aws-europe-spain-region/</guid>
-  <pubDate>Tue, 24 Nov 2026 17:38:00 GMT</pubDate>
-  <category>Data Protection</category>
   <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
   <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 </item>
@@ -1389,16 +1439,6 @@
 </item>
 
 <item>
-  <title>Attackers Compromise Microsoft&#39;s Agent Framework PyPI Package to Steal Cloud Credentials</title>
-  <link>https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html</guid>
-  <pubDate>Wed, 18 Nov 2026 06:45:26 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>Is Your Digital Identity Ready for the Quantum Era?</title>
   <link>https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</guid>
@@ -1474,26 +1514,6 @@
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/nist-just-proved-it-ai-security-can-t-be-solved-with-rules</guid>
   <pubDate>Tue, 17 Nov 2026 20:09:17 GMT</pubDate>
   <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>The DLP Visibility Gap: Can You Truly See GenAI Data Risks?</title>
-  <link>https://cloudsecurityalliance.org/articles/the-dlp-visibility-gap-can-you-truly-see-genai-data-risks</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-dlp-visibility-gap-can-you-truly-see-genai-data-risks</guid>
-  <pubDate>Tue, 17 Nov 2026 20:09:10 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>AI Agents Have Never Had More Access. Most Teams Still Can&#39;t Tell You What Their Agents Will Do With It.</title>
-  <link>https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it</guid>
-  <pubDate>Tue, 17 Nov 2026 20:09:07 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
   <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
@@ -1849,16 +1869,6 @@
 </item>
 
 <item>
-  <title>Brotli2Shell: Frequently asked questions for Google Brotli decoder vulnerability (CVE-2026-111497)</title>
-  <link>https://www.tenable.com/blog/brotli2shell-frequently-asked-questions-for-google-brotli-decoder-cve-2026-111497</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/brotli2shell-frequently-asked-questions-for-google-brotli-decoder-cve-2026-111497</guid>
-  <pubDate>Tue, 27 Oct 2026 01:19:40 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
   <title>Bringing post-quantum cryptography to geographically fenced key management</title>
   <link>https://blog.cloudflare.com/post-quantum-geo-key-manager/</link>
   <guid isPermaLink="true">https://blog.cloudflare.com/post-quantum-geo-key-manager/</guid>
@@ -2049,16 +2059,6 @@
 </item>
 
 <item>
-  <title>Fewer Findings, Faster Answers: How ActiveState and Trivy Turn a Scan Into a Verdict</title>
-  <link>https://www.aquasec.com/blog/fewer-findings-faster-answers-how-activestate-and-trivy-turn-a-scan-into-a-verdict/</link>
-  <guid isPermaLink="true">https://www.aquasec.com/blog/fewer-findings-faster-answers-how-activestate-and-trivy-turn-a-scan-into-a-verdict/</guid>
-  <pubDate>Thu, 24 Sep 2026 13:35:39 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
-  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
   <title>Risky identities continue to plague cloud infrastructures</title>
   <link>https://www.sysdig.com/blog/risky-identities-continue-to-plague-cloud-infrastructures</link>
   <guid isPermaLink="true">https://www.sysdig.com/blog/risky-identities-continue-to-plague-cloud-infrastructures</guid>
@@ -2104,26 +2104,6 @@
   <guid isPermaLink="true">https://www.sysdig.com/blog/intro-runtime-security-falco</guid>
   <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
   <category>Cloud Security</category>
-  <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
-  <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
-</item>
-
-<item>
-  <title>Nobody Reviews Delete Permissions. That&#39;s How Clouds Get Erased.</title>
-  <link>https://sonraisecurity.com/blog/nobody-reviews-delete-permissions-thats-how-clouds-get-erased/</link>
-  <guid isPermaLink="true">https://sonraisecurity.com/blog/nobody-reviews-delete-permissions-thats-how-clouds-get-erased/</guid>
-  <pubDate>Wed, 16 Sep 2026 16:31:38 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Sonrai Security. Read the original article at the publisher.</description>
-  <source url="https://sonraisecurity.com/feed/">Sonrai Security</source>
-</item>
-
-<item>
-  <title>Closing the cloud security gap with runtime security</title>
-  <link>https://www.sysdig.com/blog/closing-the-cloud-security-gap-with-runtime-security</link>
-  <guid isPermaLink="true">https://www.sysdig.com/blog/closing-the-cloud-security-gap-with-runtime-security</guid>
-  <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
   <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
 </item>
