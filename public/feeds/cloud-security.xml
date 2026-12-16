@@ -7,8 +7,48 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 19:44:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:51:39 GMT</lastBuildDate>
     <item>
+  <title>Advancing sovereign hyperscaler innovation in Germany</title>
+  <link>https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/</guid>
+  <pubDate>Wed, 16 Dec 2026 11:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs</title>
+  <link>https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves</guid>
+  <pubDate>Tue, 15 Dec 2026 21:48:28 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent</title>
+  <link>https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation</guid>
+  <pubDate>Tue, 15 Dec 2026 20:19:30 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</title>
+  <link>https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</link>
+  <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</guid>
+  <pubDate>Tue, 15 Dec 2026 19:15:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Microsoft Security. Read the original article at the publisher.</description>
+  <source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security</source>
+</item>
+
+<item>
   <title>Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook</title>
   <link>https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/</link>
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/</guid>
@@ -26,6 +66,16 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
+</item>
+
+<item>
+  <title>From NSA Guidance to Action: Planning Your Post-Quantum Migration with Snyk</title>
+  <link>https://snyk.io/blog/planning-your-post-quantum-migration-snyk/</link>
+  <guid isPermaLink="true">https://snyk.io/blog/planning-your-post-quantum-migration-snyk/</guid>
+  <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Snyk Security Research. Read the original article at the publisher.</description>
+  <source url="https://snyk.io/blog/feed/">Snyk Security Research</source>
 </item>
 
 <item>
@@ -1039,16 +1089,6 @@
 </item>
 
 <item>
-  <title>Inside Agentic Offensive Frameworks: Intent IDs</title>
-  <link>https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn</guid>
-  <pubDate>Wed, 25 Nov 2026 14:27:03 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion</title>
   <link>https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</guid>
@@ -1659,16 +1699,6 @@
 </item>
 
 <item>
-  <title>Cloud CISO Perspectives: Our security forecast for 2027</title>
-  <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-our-security-forecast-2027/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-our-security-forecast-2027/</guid>
-  <pubDate>Mon, 09 Nov 2026 16:00:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
   <title>Iris Plaza Breach May Have Exposed Data of 7.7 Million Customers</title>
   <link>https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/</link>
   <guid isPermaLink="true">https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/</guid>
@@ -1846,16 +1876,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>Whole-of-state defense: How SLED agencies can secure critical infrastructure in the AI era</title>
-  <link>https://www.tenable.com/blog/whole-of-state-security-sled-critical-infrastructure</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/whole-of-state-security-sled-critical-infrastructure</guid>
-  <pubDate>Tue, 27 Oct 2026 13:00:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
 
 <item>
@@ -2096,16 +2116,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
   <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
-</item>
-
-<item>
-  <title>Getting started with runtime security and Falco</title>
-  <link>https://www.sysdig.com/blog/intro-runtime-security-falco</link>
-  <guid isPermaLink="true">https://www.sysdig.com/blog/intro-runtime-security-falco</guid>
-  <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
-  <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
 </item>
 
   </channel>
