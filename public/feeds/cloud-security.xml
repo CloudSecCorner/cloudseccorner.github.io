@@ -7,8 +7,138 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 11:51:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:20:26 GMT</lastBuildDate>
     <item>
+  <title>What to do when you suspect a security event in your AWS account</title>
+  <link>https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/</guid>
+  <pubDate>Thu, 17 Dec 2026 02:31:25 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Accelerating PQC migration on AWS</title>
+  <link>https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/</guid>
+  <pubDate>Thu, 17 Dec 2026 01:58:49 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>The Future of OAuth Threats</title>
+  <link>https://unit42.paloaltonetworks.com/future-of-oauth-threats/</link>
+  <guid isPermaLink="true">https://unit42.paloaltonetworks.com/future-of-oauth-threats/</guid>
+  <pubDate>Wed, 16 Dec 2026 23:00:45 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Palo Alto Networks Unit 42. Read the original article at the publisher.</description>
+  <source url="https://unit42.paloaltonetworks.com/feed/">Palo Alto Networks Unit 42</source>
+</item>
+
+<item>
+  <title>New Linux &#39;Dirty Wrap&#39; Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
+  <link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</guid>
+  <pubDate>Wed, 16 Dec 2026 19:26:51 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>The best of Cyber Defense Summit 2026, now on demand</title>
+  <link>https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</guid>
+  <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</title>
+  <link>https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</guid>
+  <pubDate>Wed, 16 Dec 2026 16:56:17 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model</title>
+  <link>https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz</guid>
+  <pubDate>Wed, 16 Dec 2026 16:00:03 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>A year in milliseconds: 2026 Radar Year in Review</title>
+  <link>https://blog.cloudflare.com/radar-2026-year-in-review/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/radar-2026-year-in-review/</guid>
+  <pubDate>Wed, 16 Dec 2026 14:01:07 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half</title>
+  <link>https://www.tenable.com/blog/tenable-one-fedramp-high-in-process</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/tenable-one-fedramp-high-in-process</guid>
+  <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>You can&#39;t leak an OIDC token your Worker never sees: OIDC bindings for Workers</title>
+  <link>https://blog.cloudflare.com/oidc-workers-bindings/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/oidc-workers-bindings/</guid>
+  <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility</title>
+  <link>https://www.wiz.io/blog/wiz-workflows-security-automation</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-workflows-security-automation</guid>
+  <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>What NSPM-19 Means for Securing Federal and Critical Infrastructure</title>
+  <link>https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz</guid>
+  <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents</title>
+  <link>https://www.wiz.io/blog/break-the-identity-chain</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/break-the-identity-chain</guid>
+  <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
   <title>Advancing sovereign hyperscaler innovation in Germany</title>
   <link>https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/</link>
   <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/</guid>
@@ -116,6 +246,16 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
   <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>CSAI Foundation Announces New Executive Steering Committee for AI Resilience Center of Excellence</title>
+  <link>https://cloudsecurityalliance.org/articles/csai-foundation-announces-new-executive-steering-committee-for-ai-resilience-center-of-excellence</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/csai-foundation-announces-new-executive-steering-committee-for-ai-resilience-center-of-excellence</guid>
+  <pubDate>Mon, 14 Dec 2026 13:42:54 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -949,16 +1089,6 @@
 </item>
 
 <item>
-  <title>Closing the Cloud Security Loop: From Detection to Prevention</title>
-  <link>https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention</guid>
-  <pubDate>Mon, 30 Nov 2026 16:07:24 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</title>
   <link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</guid>
@@ -989,16 +1119,6 @@
 </item>
 
 <item>
-  <title>Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands</title>
-  <link>https://www.wiz.io/blog/wiz-at-reinvent-2026</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-at-reinvent-2026</guid>
-  <pubDate>Mon, 30 Nov 2026 13:01:02 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
   <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
   <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
@@ -1016,26 +1136,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context</title>
-  <link>https://www.wiz.io/blog/introducing-wiz-adr</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-adr</guid>
-  <pubDate>Thu, 26 Nov 2026 02:26:16 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
-  <title>A Feast for AI: What Wiz Agents are Thankful For</title>
-  <link>https://www.wiz.io/blog/what-wiz-agents-are-thankful-for</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/what-wiz-agents-are-thankful-for</guid>
-  <pubDate>Thu, 26 Nov 2026 02:10:58 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
 </item>
 
 <item>
@@ -1124,26 +1224,6 @@
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/</guid>
   <pubDate>Wed, 25 Nov 2026 01:11:09 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
-  <title>AWS Network Firewall introduces automated internet firewall mode (Preview)</title>
-  <link>https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/</guid>
-  <pubDate>Tue, 24 Nov 2026 21:30:20 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
-  <title>Delegate user access to AI agents with Amazon Cognito token exchange</title>
-  <link>https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/</guid>
-  <pubDate>Tue, 24 Nov 2026 20:01:08 GMT</pubDate>
-  <category>Cloud Security</category>
   <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
   <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 </item>
@@ -1329,16 +1409,6 @@
 </item>
 
 <item>
-  <title>Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts</title>
-  <link>https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html</guid>
-  <pubDate>Fri, 20 Nov 2026 12:20:00 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>N-able Blames Service Disruption on Cyberattack</title>
   <link>https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/</link>
   <guid isPermaLink="true">https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/</guid>
@@ -1376,16 +1446,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions</title>
-  <link>https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html</guid>
-  <pubDate>Thu, 19 Nov 2026 09:31:26 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1549,16 +1609,6 @@
 </item>
 
 <item>
-  <title>NIST Just Proved It: AI Security Can’t Be Solved With Rules</title>
-  <link>https://cloudsecurityalliance.org/articles/nist-just-proved-it-ai-security-can-t-be-solved-with-rules</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/nist-just-proved-it-ai-security-can-t-be-solved-with-rules</guid>
-  <pubDate>Tue, 17 Nov 2026 20:09:17 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin</title>
   <link>https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</guid>
@@ -1666,16 +1716,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
   <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
-  <title>Don&#39;t just flag it, fix it: How to run CodeMender in your pull requests</title>
-  <link>https://cloud.google.com/blog/products/identity-security/how-to-run-codemender-in-your-pull-requests/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-to-run-codemender-in-your-pull-requests/</guid>
-  <pubDate>Tue, 10 Nov 2026 17:00:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
 </item>
 
 <item>
@@ -1839,16 +1879,6 @@
 </item>
 
 <item>
-  <title>php2shell one week later: Why one exploit doesn’t work everywhere</title>
-  <link>https://www.tenable.com/blog/php2shell-one-week-later-why-one-exploit-doesnt-work-everywhere</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/php2shell-one-week-later-why-one-exploit-doesnt-work-everywhere</guid>
-  <pubDate>Fri, 30 Oct 2026 01:42:06 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
   <title>Integrate Aquasec and Prometheus for Greater Visibility Into Runtime Security Operations</title>
   <link>https://www.aquasec.com/blog/integrate-aquasec-and-prometheus-for-greater-visibility-into-runtime-security-operations/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/integrate-aquasec-and-prometheus-for-greater-visibility-into-runtime-security-operations/</guid>
@@ -1909,16 +1939,6 @@
 </item>
 
 <item>
-  <title>Localizing compliance at scale: Achieving South Korea’s ISMS certification</title>
-  <link>https://blog.cloudflare.com/k-isms/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/k-isms/</guid>
-  <pubDate>Thu, 22 Oct 2026 13:00:00 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
   <title>PHP2Shell: How to Protect Vulnerable PHP Workloads While Patching</title>
   <link>https://www.aquasec.com/blog/php2shell-how-to-protect-vulnerable-php-workloads-while-patching/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/php2shell-how-to-protect-vulnerable-php-workloads-while-patching/</guid>
@@ -1926,16 +1946,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>Introducing full transaction detection for Cloudflare WAF</title>
-  <link>https://blog.cloudflare.com/full-transaction-waf/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/full-transaction-waf/</guid>
-  <pubDate>Wed, 21 Oct 2026 14:10:42 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
 </item>
 
 <item>
@@ -2106,16 +2116,6 @@
   <category>Cloud Security</category>
   <description>Cloud security research from SentinelLabs. Read the original article at the publisher.</description>
   <source url="https://www.sentinelone.com/labs/feed/">SentinelLabs</source>
-</item>
-
-<item>
-  <title>Attacker infrastructure, but vibe-coded: tracking the evolution of credential harvesting platforms</title>
-  <link>https://securitylabs.datadoghq.com/articles/attacker-infrastructure-but-vibe-coded/</link>
-  <guid isPermaLink="true">https://securitylabs.datadoghq.com/articles/attacker-infrastructure-but-vibe-coded/</guid>
-  <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
-  <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
 </item>
 
   </channel>
