@@ -7,8 +7,58 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 06:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:43:34 GMT</lastBuildDate>
     <item>
+  <title>Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore</title>
+  <link>https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/</guid>
+  <pubDate>Thu, 17 Dec 2026 20:05:31 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access</title>
+  <link>https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/</guid>
+  <pubDate>Thu, 17 Dec 2026 19:29:22 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Defending Against a New Generation of AI-Powered Attacks</title>
+  <link>https://www.wiz.io/blog/defending-against-ai-powered-attacks</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/defending-against-ai-powered-attacks</guid>
+  <pubDate>Thu, 17 Dec 2026 18:31:22 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards</title>
+  <link>https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners</guid>
+  <pubDate>Thu, 17 Dec 2026 17:30:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>How AWS and OpenAI created a more secure training environment for frontier models</title>
+  <link>https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/</guid>
+  <pubDate>Thu, 17 Dec 2026 17:00:02 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
   <title>What to do when you suspect a security event in your AWS account</title>
   <link>https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/</link>
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/</guid>
@@ -36,6 +86,16 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Palo Alto Networks Unit 42. Read the original article at the publisher.</description>
   <source url="https://unit42.paloaltonetworks.com/feed/">Palo Alto Networks Unit 42</source>
+</item>
+
+<item>
+  <title>My Analysis of Anthropic&#39;s Recent Paper on Lattice-Based Encryption, and More</title>
+  <link>https://cloudsecurityalliance.org/articles/my-analysis-of-anthropic-s-recent-paper-on-lattice-based-encryption-and-more</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/my-analysis-of-anthropic-s-recent-paper-on-lattice-based-encryption-and-more</guid>
+  <pubDate>Wed, 16 Dec 2026 22:51:19 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -403,6 +463,16 @@
   <link>https://cloudsecurityalliance.org/articles/soc-2-is-getting-an-update-what-the-revised-trust-services-criteria-mean-for-your-organization</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/soc-2-is-getting-an-update-what-the-revised-trust-services-criteria-mean-for-your-organization</guid>
   <pubDate>Thu, 10 Dec 2026 17:26:35 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
+  <title>SOC 2 + AIUC-1: Comprehensive Assurance for Agentic Software</title>
+  <link>https://cloudsecurityalliance.org/articles/soc-2-aiuc-1-comprehensive-assurance-for-agentic-software</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/soc-2-aiuc-1-comprehensive-assurance-for-agentic-software</guid>
+  <pubDate>Thu, 10 Dec 2026 17:26:16 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
   <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
@@ -969,6 +1039,16 @@
 </item>
 
 <item>
+  <title>Scanning AI Assets: Catching What SCA and SAST Might Miss</title>
+  <link>https://cloudsecurityalliance.org/articles/scanning-ai-assets-catching-what-sca-and-sast-might-miss</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/scanning-ai-assets-catching-what-sca-and-sast-might-miss</guid>
+  <pubDate>Tue, 01 Dec 2026 22:35:17 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
+</item>
+
+<item>
   <title>Drop Catch Domains: What They Are, Why They Matter, and How to Act</title>
   <link>https://cloudsecurityalliance.org/articles/drop-catch-domains-what-they-are-why-they-matter-and-how-to-act</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/drop-catch-domains-what-they-are-why-they-matter-and-how-to-act</guid>
@@ -1079,16 +1159,6 @@
 </item>
 
 <item>
-  <title>Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview</title>
-  <link>https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</guid>
-  <pubDate>Mon, 30 Nov 2026 17:08:00 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</title>
   <link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</guid>
@@ -1179,16 +1249,6 @@
 </item>
 
 <item>
-  <title>Planning for 99.99 percent availability with the Amazon Cognito Plus feature plan</title>
-  <link>https://aws.amazon.com/blogs/security/planning-for-99-99-percent-availability-with-the-amazon-cognito-plus-feature-plan/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/planning-for-99-99-percent-availability-with-the-amazon-cognito-plus-feature-plan/</guid>
-  <pubDate>Wed, 25 Nov 2026 17:50:39 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion</title>
   <link>https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</guid>
@@ -1206,26 +1266,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
   <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>Introducing context-aware rules for AWS Network Firewall</title>
-  <link>https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/</guid>
-  <pubDate>Wed, 25 Nov 2026 01:19:20 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
-  <title>Introducing AWS Network Firewall Next Generation policy</title>
-  <link>https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/</guid>
-  <pubDate>Wed, 25 Nov 2026 01:11:09 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 </item>
 
 <item>
@@ -1579,36 +1619,6 @@
 </item>
 
 <item>
-  <title>MAESTRO Is Now the De Facto Industry Standard for Agentic AI Threat Modeling</title>
-  <link>https://cloudsecurityalliance.org/articles/maestro-is-now-the-de-facto-industry-standard-for-agentic-ai-threat-modeling</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/maestro-is-now-the-de-facto-industry-standard-for-agentic-ai-threat-modeling</guid>
-  <pubDate>Tue, 17 Nov 2026 20:09:53 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>Testing AI Systems: Why Static Prompt Lists Miss What Really Matters</title>
-  <link>https://cloudsecurityalliance.org/articles/testing-ai-systems-why-static-prompt-lists-miss-what-really-matters</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/testing-ai-systems-why-static-prompt-lists-miss-what-really-matters</guid>
-  <pubDate>Tue, 17 Nov 2026 20:09:27 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>FedRAMP 20x in 2027: What Cloud Service Providers Need to Know</title>
-  <link>https://cloudsecurityalliance.org/articles/fedramp-20x-in-2027-what-cloud-service-providers-need-to-know</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/fedramp-20x-in-2027-what-cloud-service-providers-need-to-know</guid>
-  <pubDate>Tue, 17 Nov 2026 20:09:21 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin</title>
   <link>https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/</guid>
@@ -1704,16 +1714,6 @@
   <guid isPermaLink="true">https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities</guid>
   <pubDate>Wed, 11 Nov 2026 05:55:43 GMT</pubDate>
   <category>Identity &amp; Access</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
-  <title>Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)</title>
-  <link>https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194</guid>
-  <pubDate>Tue, 10 Nov 2026 19:01:34 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
   <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
@@ -2093,7 +2093,7 @@
   <link>https://www.sysdig.com/blog/risky-identities-continue-to-plague-cloud-infrastructures</link>
   <guid isPermaLink="true">https://www.sysdig.com/blog/risky-identities-continue-to-plague-cloud-infrastructures</guid>
   <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-  <category>Identity &amp; Access</category>
+  <category>Cloud Security</category>
   <description>Cloud security research from Sysdig Threat Research. Read the original article at the publisher.</description>
   <source url="https://www.sysdig.com/blog/rss.xml">Sysdig Threat Research</source>
 </item>
@@ -2106,16 +2106,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Trail of Bits. Read the original article at the publisher.</description>
   <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-</item>
-
-<item>
-  <title>Don’t Call Us, We’ll Call Your APIs | TraderTraitor Backdoors Resurface on Victim With No Crypto Ties</title>
-  <link>https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties/</link>
-  <guid isPermaLink="true">https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties/</guid>
-  <pubDate>Fri, 18 Sep 2026 17:00:16 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from SentinelLabs. Read the original article at the publisher.</description>
-  <source url="https://www.sentinelone.com/labs/feed/">SentinelLabs</source>
 </item>
 
   </channel>
