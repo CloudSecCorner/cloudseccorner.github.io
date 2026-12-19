@@ -7,8 +7,78 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 05:43:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:34:34 GMT</lastBuildDate>
     <item>
+  <title>How to detect and defend against ARTEX AI agent activity in your AWS environment</title>
+  <link>https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/</guid>
+  <pubDate>Sat, 19 Dec 2026 00:58:28 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Managing vulnerabilities across the software lifecycle on AWS</title>
+  <link>https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/</guid>
+  <pubDate>Sat, 19 Dec 2026 00:55:40 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>How 10 cybersecurity startups are turning autonomous defense into a growth engine</title>
+  <link>https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/</guid>
+  <pubDate>Fri, 18 Dec 2026 20:30:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</title>
+  <link>https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/</link>
+  <guid isPermaLink="true">https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/</guid>
+  <pubDate>Fri, 18 Dec 2026 15:00:21 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Palo Alto Networks Unit 42. Read the original article at the publisher.</description>
+  <source url="https://unit42.paloaltonetworks.com/feed/">Palo Alto Networks Unit 42</source>
+</item>
+
+<item>
+  <title>In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</title>
+  <link>https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</guid>
+  <pubDate>Fri, 18 Dec 2026 14:36:17 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Fake Job Interview Led to 1Password Data Breach</title>
+  <link>https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/</guid>
+  <pubDate>Fri, 18 Dec 2026 14:31:09 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Microsoft Security Scan Triggered Major Azure Outage</title>
+  <link>https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</guid>
+  <pubDate>Fri, 18 Dec 2026 12:53:57 GMT</pubDate>
+  <category>Data Protection</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
   <title>Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore</title>
   <link>https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/</link>
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/</guid>
@@ -36,6 +106,16 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
   <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>AI-Assisted Cryptanalysis and What It Means for PQC and FHE</title>
+  <link>https://cloudsecurityalliance.org/articles/ai-assisted-cryptanalysis-and-what-it-means-for-pqc-and-fhe-csa</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-assisted-cryptanalysis-and-what-it-means-for-pqc-and-fhe-csa</guid>
+  <pubDate>Thu, 17 Dec 2026 18:29:18 GMT</pubDate>
+  <category>Data Protection</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -76,6 +156,16 @@
   <category>Cloud Security</category>
   <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
   <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>NSPM-19: Accelerating Cybersecurity in the Era of Super Intelligence</title>
+  <link>https://cloudsecurityalliance.org/articles/nspm-19-accelerating-cybersecurity-in-the-era-of-super-intelligence</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/nspm-19-accelerating-cybersecurity-in-the-era-of-super-intelligence</guid>
+  <pubDate>Wed, 16 Dec 2026 23:07:24 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1229,26 +1319,6 @@
 </item>
 
 <item>
-  <title>Secure agentic access to AWS with Enterprise-Managed Authorization</title>
-  <link>https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/</guid>
-  <pubDate>Wed, 25 Nov 2026 21:00:37 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
-  <title>Reduce operational overhead by migrating from AWS CloudHSM to AWS KMS</title>
-  <link>https://aws.amazon.com/blogs/security/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/</guid>
-  <pubDate>Wed, 25 Nov 2026 19:54:52 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion</title>
   <link>https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</guid>
@@ -1579,26 +1649,6 @@
 </item>
 
 <item>
-  <title>Is Your Digital Identity Ready for the Quantum Era?</title>
-  <link>https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/is-your-digital-identity-ready-for-the-quantum-era</guid>
-  <pubDate>Wed, 18 Nov 2026 03:38:40 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>ARTEX and Autonomous Offensive Frameworks</title>
-  <link>https://cloudsecurityalliance.org/articles/artex-and-autonomous-offensive-frameworks</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/artex-and-autonomous-offensive-frameworks</guid>
-  <pubDate>Wed, 18 Nov 2026 03:30:40 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability</title>
   <link>https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</guid>
@@ -1674,16 +1724,6 @@
   <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/autonomous-defense-at-cloud-speed-with-sentinelone-and-google-security-operations/</guid>
   <pubDate>Thu, 12 Nov 2026 17:00:00 GMT</pubDate>
   <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
-  <title>Powering agentic cloud governance: What&#39;s new in Organization Policy</title>
-  <link>https://cloud.google.com/blog/products/identity-security/ai-powered-cloud-governance-whats-new-in-organization-policy/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/ai-powered-cloud-governance-whats-new-in-organization-policy/</guid>
-  <pubDate>Thu, 12 Nov 2026 17:00:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
   <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
 </item>
