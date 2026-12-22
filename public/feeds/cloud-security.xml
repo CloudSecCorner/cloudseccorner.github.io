@@ -7,8 +7,68 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 06:00:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:54:59 GMT</lastBuildDate>
     <item>
+  <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
+  <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</guid>
+  <pubDate>Tue, 22 Dec 2026 02:28:11 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
+  <link>https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</guid>
+  <pubDate>Mon, 21 Dec 2026 18:53:31 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope</title>
+  <link>https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/</guid>
+  <pubDate>Mon, 21 Dec 2026 18:41:58 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Introducing the new rule management experience in the AWS WAF console</title>
+  <link>https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/</guid>
+  <pubDate>Mon, 21 Dec 2026 17:03:46 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Cloud CISO Perspectives: 3 cloud security lessons from 2026</title>
+  <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/</link>
+  <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/</guid>
+  <pubDate>Mon, 21 Dec 2026 17:00:00 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Introducing global rate limiting</title>
+  <link>https://blog.cloudflare.com/global-rate-limiting/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/global-rate-limiting/</guid>
+  <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
   <title>How to detect and defend against ARTEX AI agent activity in your AWS environment</title>
   <link>https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/</link>
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/</guid>
@@ -156,6 +216,16 @@
   <category>Cloud Security</category>
   <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
   <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>The 2026 Agentic Cyber Awards Showcase the Best Open-Source AI Agents, Skills, and MCP Servers for Security Teams</title>
+  <link>https://cloudsecurityalliance.org/articles/the-2026-agentic-cyber-awards-showcase-the-best-open-source-ai-agents-skills-and-mcp-servers-for-security-teams</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-2026-agentic-cyber-awards-showcase-the-best-open-source-ai-agents-skills-and-mcp-servers-for-security-teams</guid>
+  <pubDate>Wed, 16 Dec 2026 23:07:30 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1299,26 +1369,6 @@
 </item>
 
 <item>
-  <title>Make post-quantum cryptography updates routine with AWS-LC</title>
-  <link>https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/</guid>
-  <pubDate>Thu, 26 Nov 2026 00:15:29 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
-  <title>ICYMI: October 2026 @AWS Security</title>
-  <link>https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/</guid>
-  <pubDate>Wed, 25 Nov 2026 23:04:26 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion</title>
   <link>https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</guid>
@@ -1429,16 +1479,6 @@
 </item>
 
 <item>
-  <title>Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices</title>
-  <link>https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html</guid>
-  <pubDate>Mon, 23 Nov 2026 09:04:08 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day</title>
   <link>https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/</link>
   <guid isPermaLink="true">https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/</guid>
@@ -1446,16 +1486,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>Attackers&#39; AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access</title>
-  <link>https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</guid>
-  <pubDate>Sat, 21 Nov 2026 11:03:17 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1566,16 +1596,6 @@
   <category>Cloud Security</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>CSAI Foundation Announces Availability of RiskRubric to Help Enterprises Evaluate AI Risk</title>
-  <link>https://cloudsecurityalliance.org/articles/csai-foundation-announces-availability-of-riskrubric-to-help-enterprises-evaluate-ai-risk</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/csai-foundation-announces-availability-of-riskrubric-to-help-enterprises-evaluate-ai-risk</guid>
-  <pubDate>Thu, 19 Nov 2026 01:28:56 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1714,16 +1734,6 @@
   <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-isvs-are-unlocking-european-workloads-on-google-cloud-dedicated/</guid>
   <pubDate>Mon, 16 Nov 2026 08:05:00 GMT</pubDate>
   <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
-</item>
-
-<item>
-  <title>Autonomous defense at cloud speed with SentinelOne and Google Security Operations</title>
-  <link>https://cloud.google.com/blog/topics/partners/autonomous-defense-at-cloud-speed-with-sentinelone-and-google-security-operations/</link>
-  <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/autonomous-defense-at-cloud-speed-with-sentinelone-and-google-security-operations/</guid>
-  <pubDate>Thu, 12 Nov 2026 17:00:00 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
   <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
 </item>
@@ -1954,16 +1964,6 @@
   <guid isPermaLink="true">https://blog.cloudflare.com/php-ctf/</guid>
   <pubDate>Tue, 27 Oct 2026 13:00:00 GMT</pubDate>
   <category>Cloud Security</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Bringing post-quantum cryptography to geographically fenced key management</title>
-  <link>https://blog.cloudflare.com/post-quantum-geo-key-manager/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/post-quantum-geo-key-manager/</guid>
-  <pubDate>Fri, 23 Oct 2026 18:06:56 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
 </item>
