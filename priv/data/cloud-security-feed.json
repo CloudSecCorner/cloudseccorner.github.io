@@ -1,6 +1,96 @@
 {
-  "attempted_at": "2026-12-22T06:54:59Z",
+  "attempted_at": "2026-12-23T06:23:20Z",
   "items": [
+    {
+      "id": "929ffc98f1f0c002677b",
+      "published_at": "2026-12-23T03:35:12Z",
+      "source_id": "microsoft",
+      "source_name": "Microsoft Security",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "topic": "Identity & Access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    },
+    {
+      "id": "395c31f400a7228bb539",
+      "published_at": "2026-12-22T21:01:44Z",
+      "source_id": "aws",
+      "source_name": "AWS Security Blog",
+      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+      "topic": "Threat Detection & Response",
+      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/"
+    },
+    {
+      "id": "e12c09c1f45ab13319ef",
+      "published_at": "2026-12-22T20:50:57Z",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Security",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "topic": "Threat Detection & Response",
+      "url": "https://blog.cloudflare.com/autonomous-waf/"
+    },
+    {
+      "id": "8a73346865cb916044af",
+      "published_at": "2026-12-22T18:52:55Z",
+      "source_id": "aws",
+      "source_name": "AWS Security Blog",
+      "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+      "topic": "Threat Detection & Response",
+      "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/"
+    },
+    {
+      "id": "e758e3490219672525c6",
+      "published_at": "2026-12-22T18:28:16Z",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Security",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "topic": "Threat Detection & Response",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+    },
+    {
+      "id": "4d01301b1d80e278d57a",
+      "published_at": "2026-12-22T17:10:18Z",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Security",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "topic": "Threat Detection & Response",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "id": "cff8b466aade372bcc04",
+      "published_at": "2026-12-22T14:53:38Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "topic": "Identity & Access",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
+    {
+      "id": "b9cc5193e3362cf906c4",
+      "published_at": "2026-12-22T12:26:58Z",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "topic": "Identity & Access",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
+    {
+      "id": "e3348881bd5d553574f5",
+      "published_at": "2026-12-22T12:18:55Z",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "topic": "Threat Detection & Response",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
+    },
+    {
+      "id": "ad39f5c54c9d787e619e",
+      "published_at": "2026-12-22T09:44:41Z",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "topic": "Identity & Access",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
     {
       "id": "03e08597edede43fb38f",
       "published_at": "2026-12-22T02:28:11Z",
@@ -144,6 +234,15 @@
       "title": "Defending Against a New Generation of AI-Powered Attacks",
       "topic": "Threat Detection & Response",
       "url": "https://www.wiz.io/blog/defending-against-ai-powered-attacks"
+    },
+    {
+      "id": "ec648165a87c5eed9205",
+      "published_at": "2026-12-17T18:30:50Z",
+      "source_id": "csa",
+      "source_name": "Cloud Security Alliance",
+      "title": "Post-Quantum Migration Needs Confidential Computing: Protecting Keys and Code in Use",
+      "topic": "Threat Detection & Response",
+      "url": "https://cloudsecurityalliance.org/articles/post-quantum-migration-needs-confidential-computing-protecting-keys-and-code-in-use"
     },
     {
       "id": "814bb52a92387ecbdc08",
@@ -1010,15 +1109,6 @@
       "url": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/"
     },
     {
-      "id": "18a7b607352b8d0c2124",
-      "published_at": "2026-12-03T03:45:45Z",
-      "source_id": "aws",
-      "source_name": "AWS Security Blog",
-      "title": "Accelerating the adoption of post-quantum cryptography",
-      "topic": "Cloud Security",
-      "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/"
-    },
-    {
       "id": "0e2c81e6f887266c004a",
       "published_at": "2026-12-03T00:00:00Z",
       "source_id": "sysdig",
@@ -1116,15 +1206,6 @@
       "title": "Standing Orders",
       "topic": "Cloud Security",
       "url": "https://cloudsecurityalliance.org/articles/standing-orders"
-    },
-    {
-      "id": "b4d7fb75a01724ef7463",
-      "published_at": "2026-12-01T18:33:39Z",
-      "source_id": "aws",
-      "source_name": "AWS Security Blog",
-      "title": "Announcing the general availability of AWS Assurance",
-      "topic": "Threat Detection & Response",
-      "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/"
     },
     {
       "id": "4f2234cf3d966de062e3",
@@ -1280,15 +1361,6 @@
       "url": "https://cloudsecurityalliance.org/articles/how-to-mitigate-the-risk-from-ai-generated-apps-built-by-your-citizen-coder-employees"
     },
     {
-      "id": "6ad5675e55715a8c8c46",
-      "published_at": "2026-11-23T21:25:20Z",
-      "source_id": "csa",
-      "source_name": "Cloud Security Alliance",
-      "title": "Zero Trust or Zero Day: Rebalancing the Attacker–Defender Equation in the AI Era",
-      "topic": "Threat Detection & Response",
-      "url": "https://cloudsecurityalliance.org/articles/zero-trust-or-zero-day-rebalancing-the-attacker-defender-equation-in-the-ai-era"
-    },
-    {
       "id": "7057ee1866a7754a1185",
       "published_at": "2026-11-23T17:00:00Z",
       "source_id": "google",
@@ -1314,15 +1386,6 @@
       "title": "AI Runtime Security in Kubernetes: How Do You Prove Enforcement Works?",
       "topic": "Kubernetes & Containers",
       "url": "https://www.aquasec.com/blog/ai-runtime-security-in-kubernetes-how-do-you-prove-enforcement-works/"
-    },
-    {
-      "id": "89ef724f9ef49976c42f",
-      "published_at": "2026-11-23T12:28:09Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-      "topic": "Vulnerabilities & Exposure",
-      "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
     },
     {
       "id": "abda2463cf2255c67299",
@@ -1595,24 +1658,6 @@
       "url": "https://www.aquasec.com/blog/ai-agent-security-banking-runtime/"
     },
     {
-      "id": "40742b5d929625196074",
-      "published_at": "2026-11-10T13:27:44Z",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "title": "Over a Dozen Organizations Hit in Qubole Supply Chain Attack",
-      "topic": "Identity & Access",
-      "url": "https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/"
-    },
-    {
-      "id": "b475f3facfdceb204b26",
-      "published_at": "2026-11-09T12:41:27Z",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "title": "Iris Plaza Breach May Have Exposed Data of 7.7 Million Customers",
-      "topic": "Cloud Security",
-      "url": "https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/"
-    },
-    {
       "id": "45ae1b4b0f08d9c521dc",
       "published_at": "2026-11-09T00:00:00Z",
       "source_id": "datadog",
@@ -1638,15 +1683,6 @@
       "title": "After Binance, check what your signing systems can approve",
       "topic": "Kubernetes & Containers",
       "url": "https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/"
-    },
-    {
-      "id": "6d2937ae59e93a212700",
-      "published_at": "2026-11-06T09:33:51Z",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "title": "OpenAI Model Wrote Its Own Network Code to Get Around Sandbox Restrictions",
-      "topic": "Cloud Security",
-      "url": "https://www.securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions/"
     },
     {
       "id": "4b6abbdbb70347fe3aef",
@@ -1721,15 +1757,6 @@
       "url": "https://blog.cloudflare.com/emudhra-patching/"
     },
     {
-      "id": "4d4206ade98bad0ac970",
-      "published_at": "2026-10-30T14:23:43Z",
-      "source_id": "cloudflare",
-      "source_name": "Cloudflare Security",
-      "title": "Cloudflare services for private origins is now generally available",
-      "topic": "Cloud Security",
-      "url": "https://blog.cloudflare.com/private-origins-public-to-private/"
-    },
-    {
       "id": "af9d2c473296f678383c",
       "published_at": "2026-10-29T13:24:23Z",
       "source_id": "aqua",
@@ -1739,15 +1766,6 @@
       "url": "https://www.aquasec.com/blog/integrate-aquasec-and-prometheus-for-greater-visibility-into-runtime-security-operations/"
     },
     {
-      "id": "93dde8cc7b16e73253cc",
-      "published_at": "2026-10-29T12:55:00Z",
-      "source_id": "cloudflare",
-      "source_name": "Cloudflare Security",
-      "title": "Cloudflare DDoS Threat Report 2026 Q3: More swarms, fewer giants",
-      "topic": "Threat Detection & Response",
-      "url": "https://blog.cloudflare.com/ddos-threat-report-2026-q3/"
-    },
-    {
       "id": "dfcc83fa6523adbf3a1a",
       "published_at": "2026-10-27T13:17:22Z",
       "source_id": "aqua",
@@ -1755,15 +1773,6 @@
       "title": "HTTP2Shell Vulnerability: How Should Security Teams Assess and Reduce Exposure?",
       "topic": "Vulnerabilities & Exposure",
       "url": "https://www.aquasec.com/blog/http2shell-vulnerability-how-should-security-teams-assess-and-reduce-exposure/"
-    },
-    {
-      "id": "b98b75e5e3efe8c183df",
-      "published_at": "2026-10-27T13:00:00Z",
-      "source_id": "cloudflare",
-      "source_name": "Cloudflare Security",
-      "title": "Introducing the Cloudflare PHP Capture the Flag challenge",
-      "topic": "Cloud Security",
-      "url": "https://blog.cloudflare.com/php-ctf/"
     },
     {
       "id": "c59df92f9aff8257d9bb",
@@ -1916,7 +1925,7 @@
       "error": null,
       "feed_url": "https://aws.amazon.com/blogs/security/feed/",
       "id": "aws",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "AWS Security Blog",
       "site_url": "https://aws.amazon.com/blogs/security/",
       "status": "ok"
@@ -1925,7 +1934,7 @@
       "error": null,
       "feed_url": "https://cloudblog.withgoogle.com/products/identity-security/rss/",
       "id": "google",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Google Cloud Security",
       "site_url": "https://cloud.google.com/blog/products/identity-security/",
       "status": "ok"
@@ -1934,7 +1943,7 @@
       "error": null,
       "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "id": "microsoft",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Microsoft Security",
       "site_url": "https://www.microsoft.com/en-us/security/blog/",
       "status": "ok"
@@ -1943,7 +1952,7 @@
       "error": null,
       "feed_url": "https://www.wiz.io/feed/rss.xml",
       "id": "wiz",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Wiz Cloud Security",
       "site_url": "https://www.wiz.io/blog",
       "status": "ok"
@@ -1952,7 +1961,7 @@
       "error": null,
       "feed_url": "https://securitylabs.datadoghq.com/rss/feed.xml",
       "id": "datadog",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Datadog Security Labs",
       "site_url": "https://securitylabs.datadoghq.com/",
       "status": "ok"
@@ -1961,7 +1970,7 @@
       "error": null,
       "feed_url": "https://www.aquasec.com/feed/",
       "id": "aqua",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Aqua Security",
       "site_url": "https://www.aquasec.com/blog/",
       "status": "ok"
@@ -1970,7 +1979,7 @@
       "error": null,
       "feed_url": "https://www.sysdig.com/blog/rss.xml",
       "id": "sysdig",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Sysdig Threat Research",
       "site_url": "https://www.sysdig.com/blog",
       "status": "ok"
@@ -1979,7 +1988,7 @@
       "error": null,
       "feed_url": "https://unit42.paloaltonetworks.com/feed/",
       "id": "unit42",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Palo Alto Networks Unit 42",
       "site_url": "https://unit42.paloaltonetworks.com/",
       "status": "ok"
@@ -1988,7 +1997,7 @@
       "error": null,
       "feed_url": "https://blog.cloudflare.com/rss/",
       "id": "cloudflare",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Cloudflare Security",
       "site_url": "https://blog.cloudflare.com/",
       "status": "ok"
@@ -1997,7 +2006,7 @@
       "error": null,
       "feed_url": "https://www.sentinelone.com/labs/feed/",
       "id": "sentinellabs",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "SentinelLabs",
       "site_url": "https://www.sentinelone.com/labs/",
       "status": "ok"
@@ -2006,7 +2015,7 @@
       "error": null,
       "feed_url": "https://snyk.io/blog/feed/",
       "id": "snyk",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Snyk Security Research",
       "site_url": "https://snyk.io/blog/",
       "status": "ok"
@@ -2015,7 +2024,7 @@
       "error": null,
       "feed_url": "https://sonraisecurity.com/feed/",
       "id": "sonrai",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Sonrai Security",
       "site_url": "https://sonraisecurity.com/blog/",
       "status": "ok"
@@ -2024,7 +2033,7 @@
       "error": null,
       "feed_url": "https://www.tenable.com/blog/feed",
       "id": "tenable",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Tenable Research",
       "site_url": "https://www.tenable.com/blog",
       "status": "ok"
@@ -2033,7 +2042,7 @@
       "error": null,
       "feed_url": "https://www.crowdstrike.com/en-us/blog/feed",
       "id": "crowdstrike",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "CrowdStrike",
       "site_url": "https://www.crowdstrike.com/en-us/blog/",
       "status": "ok"
@@ -2042,7 +2051,7 @@
       "error": null,
       "feed_url": "https://blog.trailofbits.com/index.xml",
       "id": "trailofbits",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Trail of Bits",
       "site_url": "https://blog.trailofbits.com/",
       "status": "ok"
@@ -2051,7 +2060,7 @@
       "error": null,
       "feed_url": "https://cloudsecurityalliance.org/feed/",
       "id": "csa",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "Cloud Security Alliance",
       "site_url": "https://cloudsecurityalliance.org/blog",
       "status": "ok"
@@ -2060,7 +2069,7 @@
       "error": null,
       "feed_url": "https://www.securityweek.com/feed/",
       "id": "securityweek",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "SecurityWeek",
       "site_url": "https://www.securityweek.com/",
       "status": "ok"
@@ -2069,12 +2078,12 @@
       "error": null,
       "feed_url": "https://feeds.feedburner.com/TheHackersNews",
       "id": "hackernews",
-      "last_success_at": "2026-12-22T06:54:59Z",
+      "last_success_at": "2026-12-23T06:23:20Z",
       "name": "The Hacker News",
       "site_url": "https://thehackernews.com/",
       "status": "ok"
     }
   ],
-  "updated_at": "2026-12-22T06:54:59Z",
+  "updated_at": "2026-12-23T06:23:20Z",
   "version": 1
 }

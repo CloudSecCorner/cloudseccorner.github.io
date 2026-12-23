@@ -7,8 +7,108 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 06:54:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:23:20 GMT</lastBuildDate>
     <item>
+  <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
+  <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
+  <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</guid>
+  <pubDate>Wed, 23 Dec 2026 03:35:12 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Microsoft Security. Read the original article at the publisher.</description>
+  <source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security</source>
+</item>
+
+<item>
+  <title>Inside the new architecture behind AWS Continuum for Penetration Testing</title>
+  <link>https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/</guid>
+  <pubDate>Tue, 22 Dec 2026 21:01:44 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>Introducing Autonomous WAF: The attack is in the pattern</title>
+  <link>https://blog.cloudflare.com/autonomous-waf/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/autonomous-waf/</guid>
+  <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope</title>
+  <link>https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/</link>
+  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/</guid>
+  <pubDate>Tue, 22 Dec 2026 18:52:55 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
+  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+</item>
+
+<item>
+  <title>How we built UDP flood protection for Cloudflare Realtime</title>
+  <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
+  <pubDate>Tue, 22 Dec 2026 18:28:16 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Lessons from the front lines: Defending against AI-powered cyber attacks</title>
+  <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
+  <guid isPermaLink="true">https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</guid>
+  <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
+  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
+</item>
+
+<item>
+  <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
+  <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
+  <pubDate>Tue, 22 Dec 2026 14:53:38 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>1 Million Email Addresses Exposed in Nestle Data Breach</title>
+  <link>https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/</guid>
+  <pubDate>Tue, 22 Dec 2026 12:26:58 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</title>
+  <link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</guid>
+  <pubDate>Tue, 22 Dec 2026 12:18:55 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</title>
+  <link>https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/</guid>
+  <pubDate>Tue, 22 Dec 2026 09:44:41 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
   <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
   <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</guid>
@@ -166,6 +266,16 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
   <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Post-Quantum Migration Needs Confidential Computing: Protecting Keys and Code in Use</title>
+  <link>https://cloudsecurityalliance.org/articles/post-quantum-migration-needs-confidential-computing-protecting-keys-and-code-in-use</link>
+  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/post-quantum-migration-needs-confidential-computing-protecting-keys-and-code-in-use</guid>
+  <pubDate>Thu, 17 Dec 2026 18:30:50 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
+  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
 </item>
 
 <item>
@@ -1129,16 +1239,6 @@
 </item>
 
 <item>
-  <title>Accelerating the adoption of post-quantum cryptography</title>
-  <link>https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/</guid>
-  <pubDate>Thu, 03 Dec 2026 03:45:45 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-</item>
-
-<item>
   <title>Kubernetes 1.38 - New security features</title>
   <link>https://www.sysdig.com/blog/kubernetes-1-38-new-security-features</link>
   <guid isPermaLink="true">https://www.sysdig.com/blog/kubernetes-1-38-new-security-features</guid>
@@ -1246,16 +1346,6 @@
   <category>Cloud Security</category>
   <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
   <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
-  <title>Announcing the general availability of AWS Assurance</title>
-  <link>https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/</link>
-  <guid isPermaLink="true">https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/</guid>
-  <pubDate>Tue, 01 Dec 2026 18:33:39 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from AWS Security Blog. Read the original article at the publisher.</description>
-  <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 </item>
 
 <item>
@@ -1429,16 +1519,6 @@
 </item>
 
 <item>
-  <title>Zero Trust or Zero Day: Rebalancing the Attacker–Defender Equation in the AI Era</title>
-  <link>https://cloudsecurityalliance.org/articles/zero-trust-or-zero-day-rebalancing-the-attacker-defender-equation-in-the-ai-era</link>
-  <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/zero-trust-or-zero-day-rebalancing-the-attacker-defender-equation-in-the-ai-era</guid>
-  <pubDate>Mon, 23 Nov 2026 21:25:20 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloud Security Alliance. Read the original article at the publisher.</description>
-  <source url="https://cloudsecurityalliance.org/feed/">Cloud Security Alliance</source>
-</item>
-
-<item>
   <title>Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM</title>
   <link>https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</link>
   <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</guid>
@@ -1466,16 +1546,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation</title>
-  <link>https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html</guid>
-  <pubDate>Mon, 23 Nov 2026 12:28:09 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1779,26 +1849,6 @@
 </item>
 
 <item>
-  <title>Over a Dozen Organizations Hit in Qubole Supply Chain Attack</title>
-  <link>https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/</link>
-  <guid isPermaLink="true">https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/</guid>
-  <pubDate>Tue, 10 Nov 2026 13:27:44 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
-  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>Iris Plaza Breach May Have Exposed Data of 7.7 Million Customers</title>
-  <link>https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/</link>
-  <guid isPermaLink="true">https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/</guid>
-  <pubDate>Mon, 09 Nov 2026 12:41:27 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
-  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
   <title>On the hunt for ARTEX: understanding agentic attacks in AWS environments</title>
   <link>https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/</link>
   <guid isPermaLink="true">https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/</guid>
@@ -1826,16 +1876,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Trail of Bits. Read the original article at the publisher.</description>
   <source url="https://blog.trailofbits.com/index.xml">Trail of Bits</source>
-</item>
-
-<item>
-  <title>OpenAI Model Wrote Its Own Network Code to Get Around Sandbox Restrictions</title>
-  <link>https://www.securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions/</link>
-  <guid isPermaLink="true">https://www.securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions/</guid>
-  <pubDate>Fri, 06 Nov 2026 09:33:51 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
-  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
 </item>
 
 <item>
@@ -1919,16 +1959,6 @@
 </item>
 
 <item>
-  <title>Cloudflare services for private origins is now generally available</title>
-  <link>https://blog.cloudflare.com/private-origins-public-to-private/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/private-origins-public-to-private/</guid>
-  <pubDate>Fri, 30 Oct 2026 14:23:43 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
   <title>Integrate Aquasec and Prometheus for Greater Visibility Into Runtime Security Operations</title>
   <link>https://www.aquasec.com/blog/integrate-aquasec-and-prometheus-for-greater-visibility-into-runtime-security-operations/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/integrate-aquasec-and-prometheus-for-greater-visibility-into-runtime-security-operations/</guid>
@@ -1939,16 +1969,6 @@
 </item>
 
 <item>
-  <title>Cloudflare DDoS Threat Report 2026 Q3: More swarms, fewer giants</title>
-  <link>https://blog.cloudflare.com/ddos-threat-report-2026-q3/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/ddos-threat-report-2026-q3/</guid>
-  <pubDate>Thu, 29 Oct 2026 12:55:00 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
   <title>HTTP2Shell Vulnerability: How Should Security Teams Assess and Reduce Exposure?</title>
   <link>https://www.aquasec.com/blog/http2shell-vulnerability-how-should-security-teams-assess-and-reduce-exposure/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/http2shell-vulnerability-how-should-security-teams-assess-and-reduce-exposure/</guid>
@@ -1956,16 +1976,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>Introducing the Cloudflare PHP Capture the Flag challenge</title>
-  <link>https://blog.cloudflare.com/php-ctf/</link>
-  <guid isPermaLink="true">https://blog.cloudflare.com/php-ctf/</guid>
-  <pubDate>Tue, 27 Oct 2026 13:00:00 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
-  <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
 </item>
 
 <item>
