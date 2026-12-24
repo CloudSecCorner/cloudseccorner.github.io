@@ -7,8 +7,68 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 06:23:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:32:31 GMT</lastBuildDate>
     <item>
+  <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
+  <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</guid>
+  <pubDate>Wed, 23 Dec 2026 16:50:51 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Cyber Incident Velocity in the Age of AI-Enabled Attackers</title>
+  <link>https://www.wiz.io/blog/ai-cyber-incident-trends-data</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/ai-cyber-incident-trends-data</guid>
+  <pubDate>Wed, 23 Dec 2026 16:46:14 GMT</pubDate>
+  <category>Threat Detection &amp; Response</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway</title>
+  <link>https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway</guid>
+  <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
+  <title>Santa’s Second List: Which AI Agents Are Naughty or Nice?</title>
+  <link>https://www.wiz.io/blog/naughty-nice-list-ai-agents</link>
+  <guid isPermaLink="true">https://www.wiz.io/blog/naughty-nice-list-ai-agents</guid>
+  <pubDate>Wed, 23 Dec 2026 13:45:55 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
+  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
+</item>
+
+<item>
+  <title>Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins</title>
+  <link>https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</guid>
+  <pubDate>Wed, 23 Dec 2026 10:00:46 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
+  <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</guid>
+  <pubDate>Wed, 23 Dec 2026 08:06:55 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
   <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
   <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
   <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</guid>
@@ -476,6 +536,16 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Google Cloud Security. Read the original article at the publisher.</description>
   <source url="https://cloudblog.withgoogle.com/products/identity-security/rss/">Google Cloud Security</source>
+</item>
+
+<item>
+  <title>Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database</title>
+  <link>https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution</guid>
+  <pubDate>Wed, 16 Dec 2026 10:10:14 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
 
 <item>
@@ -1279,16 +1349,6 @@
 </item>
 
 <item>
-  <title>Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph</title>
-  <link>https://www.wiz.io/blog/introducing-wiz-for-saas-security</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-for-saas-security</guid>
-  <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>Securing AI: Analysis of the Complete Security Stack with Governance and Controls</title>
   <link>https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls</guid>
@@ -1379,16 +1439,6 @@
 </item>
 
 <item>
-  <title>Wiz Green Agent is now generally available: Remediate risks at AI speed</title>
-  <link>https://www.wiz.io/blog/wiz-green-agent-generally-available</link>
-  <guid isPermaLink="true">https://www.wiz.io/blog/wiz-green-agent-generally-available</guid>
-  <pubDate>Tue, 01 Dec 2026 13:00:05 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
-  <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
   <title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
   <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
   <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
@@ -1406,16 +1456,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
   <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
-</item>
-
-<item>
-  <title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</title>
-  <link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</guid>
-  <pubDate>Mon, 30 Nov 2026 16:02:56 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1459,16 +1499,6 @@
 </item>
 
 <item>
-  <title>Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion</title>
-  <link>https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</guid>
-  <pubDate>Wed, 25 Nov 2026 06:37:06 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>After FBI Alert on ARTEX, CISOs Report What Worked Against AI-Run Attacks: Cloud Security Alliance CISO Community Releases “The Third Wave”</title>
   <link>https://cloudsecurityalliance.org/articles/after-fbi-alert-on-artex-cloud-security-alliance-ciso-community-releases-the-third-wave</link>
   <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/after-fbi-alert-on-artex-cloud-security-alliance-ciso-community-releases-the-third-wave</guid>
@@ -1496,16 +1526,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets</title>
-  <link>https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html</guid>
-  <pubDate>Tue, 24 Nov 2026 10:44:49 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1739,16 +1759,6 @@
 </item>
 
 <item>
-  <title>Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability</title>
-  <link>https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</guid>
-  <pubDate>Wed, 18 Nov 2026 02:49:16 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
-</item>
-
-<item>
   <title>Java4Shell Vulnerability: How Should Security Teams Identify and Reduce Exposure?</title>
   <link>https://www.aquasec.com/blog/java4shell-vulnerability-how-should-security-teams-identify-and-reduce-exposure/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/java4shell-vulnerability-how-should-security-teams-identify-and-reduce-exposure/</guid>
@@ -1826,16 +1836,6 @@
   <category>Threat Detection &amp; Response</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities</title>
-  <link>https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities</guid>
-  <pubDate>Wed, 11 Nov 2026 05:55:43 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
 
 <item>
