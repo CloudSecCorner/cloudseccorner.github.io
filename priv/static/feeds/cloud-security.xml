@@ -7,8 +7,18 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 06:42:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:25:22 GMT</lastBuildDate>
     <item>
+  <title>CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor</title>
+  <link>https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor</link>
+  <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor</guid>
+  <pubDate>Fri, 25 Dec 2026 08:58:32 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
+  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
+</item>
+
+<item>
   <title>ScyllaDB Cloud Breach Exposes Customer Data and Source Code</title>
   <link>https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</link>
   <guid isPermaLink="true">https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</guid>
@@ -1746,16 +1756,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Fix Tenable One findings where developers work: Tenable and OpenAI Daybreak Defense Factory</title>
-  <link>https://www.tenable.com/blog/openai-connector-tenable-one-codex-security</link>
-  <guid isPermaLink="true">https://www.tenable.com/blog/openai-connector-tenable-one-codex-security</guid>
-  <pubDate>Wed, 18 Nov 2026 13:00:00 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Tenable Research. Read the original article at the publisher.</description>
-  <source url="https://www.tenable.com/blog/feed">Tenable Research</source>
 </item>
 
 <item>

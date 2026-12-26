@@ -1,6 +1,15 @@
 {
-  "attempted_at": "2026-12-25T06:42:50Z",
+  "attempted_at": "2026-12-26T06:25:22Z",
   "items": [
+    {
+      "id": "28000bb24bd4c2be3b4b",
+      "published_at": "2026-12-25T08:58:32Z",
+      "source_id": "tenable",
+      "source_name": "Tenable Research",
+      "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+      "topic": "Identity & Access",
+      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+    },
     {
       "id": "9e617e06c644f87c2525",
       "published_at": "2026-12-24T12:19:04Z",
@@ -1568,15 +1577,6 @@
       "url": "https://blog.cloudflare.com/java4shell-waf-protection/"
     },
     {
-      "id": "2556201861a297449237",
-      "published_at": "2026-11-18T13:00:00Z",
-      "source_id": "tenable",
-      "source_name": "Tenable Research",
-      "title": "Fix Tenable One findings where developers work: Tenable and OpenAI Daybreak Defense Factory",
-      "topic": "Vulnerabilities & Exposure",
-      "url": "https://www.tenable.com/blog/openai-connector-tenable-one-codex-security"
-    },
-    {
       "id": "6a6d4ba4fca41cb142bc",
       "published_at": "2026-11-18T11:05:39Z",
       "source_id": "securityweek",
@@ -1916,7 +1916,7 @@
       "error": null,
       "feed_url": "https://aws.amazon.com/blogs/security/feed/",
       "id": "aws",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "AWS Security Blog",
       "site_url": "https://aws.amazon.com/blogs/security/",
       "status": "ok"
@@ -1925,7 +1925,7 @@
       "error": null,
       "feed_url": "https://cloudblog.withgoogle.com/products/identity-security/rss/",
       "id": "google",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Google Cloud Security",
       "site_url": "https://cloud.google.com/blog/products/identity-security/",
       "status": "ok"
@@ -1934,7 +1934,7 @@
       "error": null,
       "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "id": "microsoft",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Microsoft Security",
       "site_url": "https://www.microsoft.com/en-us/security/blog/",
       "status": "ok"
@@ -1943,7 +1943,7 @@
       "error": null,
       "feed_url": "https://www.wiz.io/feed/rss.xml",
       "id": "wiz",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Wiz Cloud Security",
       "site_url": "https://www.wiz.io/blog",
       "status": "ok"
@@ -1952,7 +1952,7 @@
       "error": null,
       "feed_url": "https://securitylabs.datadoghq.com/rss/feed.xml",
       "id": "datadog",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Datadog Security Labs",
       "site_url": "https://securitylabs.datadoghq.com/",
       "status": "ok"
@@ -1961,7 +1961,7 @@
       "error": null,
       "feed_url": "https://www.aquasec.com/feed/",
       "id": "aqua",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Aqua Security",
       "site_url": "https://www.aquasec.com/blog/",
       "status": "ok"
@@ -1970,7 +1970,7 @@
       "error": null,
       "feed_url": "https://www.sysdig.com/blog/rss.xml",
       "id": "sysdig",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Sysdig Threat Research",
       "site_url": "https://www.sysdig.com/blog",
       "status": "ok"
@@ -1979,7 +1979,7 @@
       "error": null,
       "feed_url": "https://unit42.paloaltonetworks.com/feed/",
       "id": "unit42",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Palo Alto Networks Unit 42",
       "site_url": "https://unit42.paloaltonetworks.com/",
       "status": "ok"
@@ -1988,7 +1988,7 @@
       "error": null,
       "feed_url": "https://blog.cloudflare.com/rss/",
       "id": "cloudflare",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Cloudflare Security",
       "site_url": "https://blog.cloudflare.com/",
       "status": "ok"
@@ -1997,7 +1997,7 @@
       "error": null,
       "feed_url": "https://www.sentinelone.com/labs/feed/",
       "id": "sentinellabs",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "SentinelLabs",
       "site_url": "https://www.sentinelone.com/labs/",
       "status": "ok"
@@ -2006,7 +2006,7 @@
       "error": null,
       "feed_url": "https://snyk.io/blog/feed/",
       "id": "snyk",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Snyk Security Research",
       "site_url": "https://snyk.io/blog/",
       "status": "ok"
@@ -2015,7 +2015,7 @@
       "error": null,
       "feed_url": "https://sonraisecurity.com/feed/",
       "id": "sonrai",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Sonrai Security",
       "site_url": "https://sonraisecurity.com/blog/",
       "status": "ok"
@@ -2024,7 +2024,7 @@
       "error": null,
       "feed_url": "https://www.tenable.com/blog/feed",
       "id": "tenable",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Tenable Research",
       "site_url": "https://www.tenable.com/blog",
       "status": "ok"
@@ -2033,7 +2033,7 @@
       "error": null,
       "feed_url": "https://www.crowdstrike.com/en-us/blog/feed",
       "id": "crowdstrike",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "CrowdStrike",
       "site_url": "https://www.crowdstrike.com/en-us/blog/",
       "status": "ok"
@@ -2042,7 +2042,7 @@
       "error": null,
       "feed_url": "https://blog.trailofbits.com/index.xml",
       "id": "trailofbits",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Trail of Bits",
       "site_url": "https://blog.trailofbits.com/",
       "status": "ok"
@@ -2051,7 +2051,7 @@
       "error": null,
       "feed_url": "https://cloudsecurityalliance.org/feed/",
       "id": "csa",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "Cloud Security Alliance",
       "site_url": "https://cloudsecurityalliance.org/blog",
       "status": "ok"
@@ -2060,7 +2060,7 @@
       "error": null,
       "feed_url": "https://www.securityweek.com/feed/",
       "id": "securityweek",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "SecurityWeek",
       "site_url": "https://www.securityweek.com/",
       "status": "ok"
@@ -2069,12 +2069,12 @@
       "error": null,
       "feed_url": "https://feeds.feedburner.com/TheHackersNews",
       "id": "hackernews",
-      "last_success_at": "2026-12-25T06:42:50Z",
+      "last_success_at": "2026-12-26T06:25:22Z",
       "name": "The Hacker News",
       "site_url": "https://thehackernews.com/",
       "status": "ok"
     }
   ],
-  "updated_at": "2026-12-25T06:42:50Z",
+  "updated_at": "2026-12-26T06:25:22Z",
   "version": 1
 }
