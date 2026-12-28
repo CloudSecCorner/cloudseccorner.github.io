@@ -7,8 +7,18 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 06:16:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:10:51 GMT</lastBuildDate>
     <item>
+  <title>Intruder Breached Mistral AI&#39;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+  <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</guid>
+  <pubDate>Mon, 28 Dec 2026 04:34:56 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
   <title>CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor</title>
   <link>https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor</guid>
@@ -1306,16 +1316,6 @@
   <category>Cloud Security</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies</title>
-  <link>https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html</guid>
-  <pubDate>Thu, 03 Dec 2026 08:56:46 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
