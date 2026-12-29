@@ -7,8 +7,68 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 07:10:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:32:03 GMT</lastBuildDate>
     <item>
+  <title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
+  <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</guid>
+  <pubDate>Tue, 29 Dec 2026 03:48:40 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
+  <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</guid>
+  <pubDate>Tue, 29 Dec 2026 03:17:05 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
+  <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</guid>
+  <pubDate>Tue, 29 Dec 2026 03:01:25 GMT</pubDate>
+  <category>Kubernetes &amp; Containers</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
+  <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</guid>
+  <pubDate>Mon, 28 Dec 2026 16:27:40 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
+  <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</guid>
+  <pubDate>Mon, 28 Dec 2026 16:09:24 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Blackboard Breach Triggers Global Learning Platform Outage</title>
+  <link>https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</guid>
+  <pubDate>Mon, 28 Dec 2026 09:04:53 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
   <title>Intruder Breached Mistral AI&#39;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
   <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</guid>
@@ -1059,16 +1119,6 @@
 </item>
 
 <item>
-  <title>Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident</title>
-  <link>https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html</guid>
-  <pubDate>Tue, 08 Dec 2026 12:50:20 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</title>
   <link>https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</link>
   <guid isPermaLink="true">https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</guid>
@@ -1076,16 +1126,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
   <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
-  <title>HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack</title>
-  <link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</guid>
-  <pubDate>Tue, 08 Dec 2026 08:48:17 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1179,26 +1219,6 @@
 </item>
 
 <item>
-  <title>The State of Cybersecurity in the Age of AI</title>
-  <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</guid>
-  <pubDate>Sat, 05 Dec 2026 11:16:48 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
-  <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
-  <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</guid>
-  <pubDate>Sat, 05 Dec 2026 05:51:09 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>Introducing AWS Credential Daemon</title>
   <link>https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/</link>
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/</guid>
@@ -1246,16 +1266,6 @@
   <category>Identity &amp; Access</category>
   <description>Cloud security research from Wiz Cloud Security. Read the original article at the publisher.</description>
   <source url="https://www.wiz.io/feed/rss.xml">Wiz Cloud Security</source>
-</item>
-
-<item>
-  <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
-  <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</guid>
-  <pubDate>Fri, 04 Dec 2026 11:36:14 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 </item>
 
 <item>
@@ -1829,16 +1839,6 @@
 </item>
 
 <item>
-  <title>Critical Red Hat Quay Vulnerability Could Expose Private Container Images</title>
-  <link>https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/</link>
-  <guid isPermaLink="true">https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/</guid>
-  <pubDate>Thu, 12 Nov 2026 09:23:21 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
-  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
   <title>Why Does AI Agent Security in Banking Require More Than Alerts?</title>
   <link>https://www.aquasec.com/blog/ai-agent-security-banking-runtime/</link>
   <guid isPermaLink="true">https://www.aquasec.com/blog/ai-agent-security-banking-runtime/</guid>
@@ -2116,16 +2116,6 @@
   <category>Cloud Security</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>OperTraitors: How Kubernetes Operators Betray Your Security Posture</title>
-  <link>https://unit42.paloaltonetworks.com/agentic-ai-kubernetes-operator-risks/</link>
-  <guid isPermaLink="true">https://unit42.paloaltonetworks.com/agentic-ai-kubernetes-operator-risks/</guid>
-  <pubDate>Tue, 29 Sep 2026 10:00:48 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from Palo Alto Networks Unit 42. Read the original article at the publisher.</description>
-  <source url="https://unit42.paloaltonetworks.com/feed/">Palo Alto Networks Unit 42</source>
 </item>
 
   </channel>

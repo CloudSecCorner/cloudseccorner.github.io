@@ -1,6 +1,60 @@
 {
-  "attempted_at": "2026-12-28T07:10:51Z",
+  "attempted_at": "2026-12-29T07:32:03Z",
   "items": [
+    {
+      "id": "25292a9e203e600b8c91",
+      "published_at": "2026-12-29T03:48:40Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "topic": "Identity & Access",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+      "id": "4421ce592d73d19df656",
+      "published_at": "2026-12-29T03:17:05Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "topic": "Identity & Access",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+      "id": "cd012c811f7ff5890317",
+      "published_at": "2026-12-29T03:01:25Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "topic": "Kubernetes & Containers",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+    },
+    {
+      "id": "25cd586db4c24d284fe0",
+      "published_at": "2026-12-28T16:27:40Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "topic": "Identity & Access",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "id": "4f0ea43b164b5f1a292c",
+      "published_at": "2026-12-28T16:09:24Z",
+      "source_id": "hackernews",
+      "source_name": "The Hacker News",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "topic": "Identity & Access",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    },
+    {
+      "id": "0dc8260047bdcaaf1477",
+      "published_at": "2026-12-28T09:04:53Z",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "topic": "Cloud Security",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+    },
     {
       "id": "c9236509423e6aa4a46e",
       "published_at": "2026-12-28T04:34:56Z",
@@ -947,15 +1001,6 @@
       "url": "https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed/"
     },
     {
-      "id": "cd5ba9f020f66dcf95fe",
-      "published_at": "2026-12-08T12:50:20Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "topic": "Identity & Access",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
-    },
-    {
       "id": "953fe0aed37d7a9a985d",
       "published_at": "2026-12-08T12:00:00Z",
       "source_id": "securityweek",
@@ -963,15 +1008,6 @@
       "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
       "topic": "Kubernetes & Containers",
       "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
-    },
-    {
-      "id": "70d03caf778b3247f155",
-      "published_at": "2026-12-08T08:48:17Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "topic": "Identity & Access",
-      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
     },
     {
       "id": "742c943693e5f866424f",
@@ -1055,24 +1091,6 @@
       "url": "https://cloudsecurityalliance.org/articles/cso-awards-names-cloud-security-alliance-ai-security-maturity-model-as-2027-winner"
     },
     {
-      "id": "c35a2012f81e600195b3",
-      "published_at": "2026-12-05T11:16:48Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "topic": "Vulnerabilities & Exposure",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
-    },
-    {
-      "id": "161b9f91c0fec8d8ee85",
-      "published_at": "2026-12-05T05:51:09Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "topic": "Identity & Access",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
-    },
-    {
       "id": "63cbb4bd1c6474f3f961",
       "published_at": "2026-12-04T21:57:05Z",
       "source_id": "aws",
@@ -1116,15 +1134,6 @@
       "title": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
       "topic": "Identity & Access",
       "url": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available"
-    },
-    {
-      "id": "5b341a7601546984b0bf",
-      "published_at": "2026-12-04T11:36:14Z",
-      "source_id": "hackernews",
-      "source_name": "The Hacker News",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "topic": "Threat Detection & Response",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
     },
     {
       "id": "cfd7362adb56f556134f",
@@ -1640,15 +1649,6 @@
       "url": "https://cloud.google.com/blog/products/identity-security/how-isvs-are-unlocking-european-workloads-on-google-cloud-dedicated/"
     },
     {
-      "id": "a84ff71208fbfdbb9a9e",
-      "published_at": "2026-11-12T09:23:21Z",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "title": "Critical Red Hat Quay Vulnerability Could Expose Private Container Images",
-      "topic": "Kubernetes & Containers",
-      "url": "https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/"
-    },
-    {
       "id": "7fc89b98246fda109f84",
       "published_at": "2026-11-10T14:56:52Z",
       "source_id": "aqua",
@@ -1899,15 +1899,6 @@
       "title": "Supply Chain Security Has the Operating Model Backwards",
       "topic": "Cloud Security",
       "url": "https://www.aquasec.com/blog/supply-chain-security-has-the-operating-model-backwards/"
-    },
-    {
-      "id": "c54dc6688854003d7369",
-      "published_at": "2026-09-29T10:00:48Z",
-      "source_id": "unit42",
-      "source_name": "Palo Alto Networks Unit 42",
-      "title": "OperTraitors: How Kubernetes Operators Betray Your Security Posture",
-      "topic": "Kubernetes & Containers",
-      "url": "https://unit42.paloaltonetworks.com/agentic-ai-kubernetes-operator-risks/"
     }
   ],
   "refresh_interval_hours": 24,
@@ -1916,7 +1907,7 @@
       "error": null,
       "feed_url": "https://aws.amazon.com/blogs/security/feed/",
       "id": "aws",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "AWS Security Blog",
       "site_url": "https://aws.amazon.com/blogs/security/",
       "status": "ok"
@@ -1925,7 +1916,7 @@
       "error": null,
       "feed_url": "https://cloudblog.withgoogle.com/products/identity-security/rss/",
       "id": "google",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Google Cloud Security",
       "site_url": "https://cloud.google.com/blog/products/identity-security/",
       "status": "ok"
@@ -1934,7 +1925,7 @@
       "error": null,
       "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "id": "microsoft",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Microsoft Security",
       "site_url": "https://www.microsoft.com/en-us/security/blog/",
       "status": "ok"
@@ -1943,7 +1934,7 @@
       "error": null,
       "feed_url": "https://www.wiz.io/feed/rss.xml",
       "id": "wiz",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Wiz Cloud Security",
       "site_url": "https://www.wiz.io/blog",
       "status": "ok"
@@ -1952,7 +1943,7 @@
       "error": null,
       "feed_url": "https://securitylabs.datadoghq.com/rss/feed.xml",
       "id": "datadog",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Datadog Security Labs",
       "site_url": "https://securitylabs.datadoghq.com/",
       "status": "ok"
@@ -1961,7 +1952,7 @@
       "error": null,
       "feed_url": "https://www.aquasec.com/feed/",
       "id": "aqua",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Aqua Security",
       "site_url": "https://www.aquasec.com/blog/",
       "status": "ok"
@@ -1970,7 +1961,7 @@
       "error": null,
       "feed_url": "https://www.sysdig.com/blog/rss.xml",
       "id": "sysdig",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Sysdig Threat Research",
       "site_url": "https://www.sysdig.com/blog",
       "status": "ok"
@@ -1979,7 +1970,7 @@
       "error": null,
       "feed_url": "https://unit42.paloaltonetworks.com/feed/",
       "id": "unit42",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Palo Alto Networks Unit 42",
       "site_url": "https://unit42.paloaltonetworks.com/",
       "status": "ok"
@@ -1988,7 +1979,7 @@
       "error": null,
       "feed_url": "https://blog.cloudflare.com/rss/",
       "id": "cloudflare",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Cloudflare Security",
       "site_url": "https://blog.cloudflare.com/",
       "status": "ok"
@@ -1997,7 +1988,7 @@
       "error": null,
       "feed_url": "https://www.sentinelone.com/labs/feed/",
       "id": "sentinellabs",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "SentinelLabs",
       "site_url": "https://www.sentinelone.com/labs/",
       "status": "ok"
@@ -2006,7 +1997,7 @@
       "error": null,
       "feed_url": "https://snyk.io/blog/feed/",
       "id": "snyk",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Snyk Security Research",
       "site_url": "https://snyk.io/blog/",
       "status": "ok"
@@ -2015,7 +2006,7 @@
       "error": null,
       "feed_url": "https://sonraisecurity.com/feed/",
       "id": "sonrai",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Sonrai Security",
       "site_url": "https://sonraisecurity.com/blog/",
       "status": "ok"
@@ -2024,7 +2015,7 @@
       "error": null,
       "feed_url": "https://www.tenable.com/blog/feed",
       "id": "tenable",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Tenable Research",
       "site_url": "https://www.tenable.com/blog",
       "status": "ok"
@@ -2033,7 +2024,7 @@
       "error": null,
       "feed_url": "https://www.crowdstrike.com/en-us/blog/feed",
       "id": "crowdstrike",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "CrowdStrike",
       "site_url": "https://www.crowdstrike.com/en-us/blog/",
       "status": "ok"
@@ -2042,7 +2033,7 @@
       "error": null,
       "feed_url": "https://blog.trailofbits.com/index.xml",
       "id": "trailofbits",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Trail of Bits",
       "site_url": "https://blog.trailofbits.com/",
       "status": "ok"
@@ -2051,7 +2042,7 @@
       "error": null,
       "feed_url": "https://cloudsecurityalliance.org/feed/",
       "id": "csa",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "Cloud Security Alliance",
       "site_url": "https://cloudsecurityalliance.org/blog",
       "status": "ok"
@@ -2060,7 +2051,7 @@
       "error": null,
       "feed_url": "https://www.securityweek.com/feed/",
       "id": "securityweek",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "SecurityWeek",
       "site_url": "https://www.securityweek.com/",
       "status": "ok"
@@ -2069,12 +2060,12 @@
       "error": null,
       "feed_url": "https://feeds.feedburner.com/TheHackersNews",
       "id": "hackernews",
-      "last_success_at": "2026-12-28T07:10:51Z",
+      "last_success_at": "2026-12-29T07:32:03Z",
       "name": "The Hacker News",
       "site_url": "https://thehackernews.com/",
       "status": "ok"
     }
   ],
-  "updated_at": "2026-12-28T07:10:51Z",
+  "updated_at": "2026-12-29T07:32:03Z",
   "version": 1
 }
