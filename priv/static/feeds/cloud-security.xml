@@ -7,8 +7,38 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 07:32:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:58:23 GMT</lastBuildDate>
     <item>
+  <title>Google Working to Identify Hacker Who Stole Gemini AI Code</title>
+  <link>https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/</guid>
+  <pubDate>Tue, 29 Dec 2026 17:58:28 GMT</pubDate>
+  <category>Cloud Security</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
+  <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
+  <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</guid>
+  <pubDate>Tue, 29 Dec 2026 16:11:48 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
+  <title>Citrix Cloud Service Hacked via Known Apache Vulnerability</title>
+  <link>https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/</link>
+  <guid isPermaLink="true">https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/</guid>
+  <pubDate>Tue, 29 Dec 2026 10:50:00 GMT</pubDate>
+  <category>Vulnerabilities &amp; Exposure</category>
+  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
+  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+</item>
+
+<item>
   <title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
   <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
   <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</guid>
@@ -1049,16 +1079,6 @@
 </item>
 
 <item>
-  <title>Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</title>
-  <link>https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html</guid>
-  <pubDate>Wed, 09 Dec 2026 06:22:09 GMT</pubDate>
-  <category>Threat Detection &amp; Response</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>AWS Organizations adds one-time passcode verification for accepting organization invitations</title>
   <link>https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/</link>
   <guid isPermaLink="true">https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/</guid>
@@ -1709,16 +1729,6 @@
 </item>
 
 <item>
-  <title>Java4Shell Exploitation Attempts Begin as Vendors Rush Out Advisories</title>
-  <link>https://www.securityweek.com/java4shell-exploitation-attempts-begin-as-vendors-rush-out-advisories/</link>
-  <guid isPermaLink="true">https://www.securityweek.com/java4shell-exploitation-attempts-begin-as-vendors-rush-out-advisories/</guid>
-  <pubDate>Thu, 19 Nov 2026 09:10:58 GMT</pubDate>
-  <category>Cloud Security</category>
-  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
-  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-</item>
-
-<item>
   <title>NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities</title>
   <link>https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx</guid>
@@ -1766,16 +1776,6 @@
   <category>Vulnerabilities &amp; Exposure</category>
   <description>Cloud security research from Cloudflare Security. Read the original article at the publisher.</description>
   <source url="https://blog.cloudflare.com/rss/">Cloudflare Security</source>
-</item>
-
-<item>
-  <title>Microsoft Agent Framework Releases Poisoned With Credential Stealer</title>
-  <link>https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/</link>
-  <guid isPermaLink="true">https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/</guid>
-  <pubDate>Wed, 18 Nov 2026 11:05:39 GMT</pubDate>
-  <category>Identity &amp; Access</category>
-  <description>Cloud security research from SecurityWeek. Read the original article at the publisher.</description>
-  <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
 </item>
 
 <item>
@@ -2104,16 +2104,6 @@
   <guid isPermaLink="true">https://www.aquasec.com/blog/integrate-aqua-and-jira-to-turn-security-findings-into-action/</guid>
   <pubDate>Fri, 02 Oct 2026 13:12:39 GMT</pubDate>
   <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
-  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
-</item>
-
-<item>
-  <title>Supply Chain Security Has the Operating Model Backwards</title>
-  <link>https://www.aquasec.com/blog/supply-chain-security-has-the-operating-model-backwards/</link>
-  <guid isPermaLink="true">https://www.aquasec.com/blog/supply-chain-security-has-the-operating-model-backwards/</guid>
-  <pubDate>Wed, 30 Sep 2026 12:47:21 GMT</pubDate>
-  <category>Cloud Security</category>
   <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
   <source url="https://www.aquasec.com/feed/">Aqua Security</source>
 </item>
