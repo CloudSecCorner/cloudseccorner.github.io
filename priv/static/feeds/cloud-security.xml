@@ -7,8 +7,18 @@
     <language>en</language>
     <ttl>1440</ttl>
     <atom:link href="https://cloudsecuritycorner.com/feeds/cloud-security.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 07:00:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:26:21 GMT</lastBuildDate>
     <item>
+  <title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
+  <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</guid>
+  <pubDate>Fri, 01 Jan 2027 07:02:29 GMT</pubDate>
+  <category>Identity &amp; Access</category>
+  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
+  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+</item>
+
+<item>
   <title>glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities</title>
   <link>https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux</guid>
@@ -1059,16 +1069,6 @@
 </item>
 
 <item>
-  <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
-  <link>https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</link>
-  <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</guid>
-  <pubDate>Wed, 09 Dec 2026 12:40:00 GMT</pubDate>
-  <category>Kubernetes &amp; Containers</category>
-  <description>Cloud security research from The Hacker News. Read the original article at the publisher.</description>
-  <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-</item>
-
-<item>
   <title>CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework</title>
   <link>https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</link>
   <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</guid>
@@ -2096,16 +2096,6 @@
   <category>Kubernetes &amp; Containers</category>
   <description>Cloud security research from Datadog Security Labs. Read the original article at the publisher.</description>
   <source url="https://securitylabs.datadoghq.com/rss/feed.xml">Datadog Security Labs</source>
-</item>
-
-<item>
-  <title>Integrate Aqua and Jira to Turn Security Findings Into Action</title>
-  <link>https://www.aquasec.com/blog/integrate-aqua-and-jira-to-turn-security-findings-into-action/</link>
-  <guid isPermaLink="true">https://www.aquasec.com/blog/integrate-aqua-and-jira-to-turn-security-findings-into-action/</guid>
-  <pubDate>Fri, 02 Oct 2026 13:12:39 GMT</pubDate>
-  <category>Vulnerabilities &amp; Exposure</category>
-  <description>Cloud security research from Aqua Security. Read the original article at the publisher.</description>
-  <source url="https://www.aquasec.com/feed/">Aqua Security</source>
 </item>
 
   </channel>
